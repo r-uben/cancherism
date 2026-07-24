@@ -6,19 +6,21 @@ Last updated: 2026-07-25
 
 - Local: `~/repos/other/cancherism`
 - Remote: https://github.com/r-uben/cancherism
-- Branch: `main` @ `e71009b` (clean, synced)
+- Branch: `main` @ `0590ee0` (+ local STATUS/writeup publish pointer pending commit)
+- Public note: https://rubenfernandezfuertes.com/posts/2026/july/cancherism-fouls-cards-and-the-wrong-p-value.html
 
 ## Stage
 
-**HF data + multi-country panels + path-wide minute narration live.**  
-Write-up locked. L3 video still empty. Evidence stack usable for the
-Werning-style foul-volume debate; next big gain is video or publication.
+**Published as website post (pending site deploy).**  
+HF data + multi-country panels + path-wide minute narration live. Write-up locked
+and mirrored to the personal site. L3 video still empty.
 
 ## Live drafts / artefacts
 
 | Path | Role |
 |------|------|
-| `output/writeup_cancherism.md` | Locked public note |
+| `output/writeup_cancherism.md` | Locked public note (source markdown) |
+| Site post | `website/posts/2026/july/cancherism-fouls-cards-and-the-wrong-p-value.html` |
 | `output/multicountry_consensus_summary.md` | Country-family scorecard |
 | `data/analysis/` | **Analysis-ready HF pack** |
 | `data/analysis/DATA_DICTIONARY.md` | Schema + joins |
@@ -66,18 +68,18 @@ python3 scripts/08_path_minute_narration.py
 - Minute narration: Opta dense path-wide; BBC all 8 matches; ES/AR live for **final only**.
 - E01 stays **aggregate** (not 13 foul-level multi-source events).
 - Repo lives under `~/repos/other/`, not `research/`.
+- **Publish path:** personal site post + news blurb + RSS (not a journal submission).
 
 ## Outstanding TODOs
 
-1. Human L3 video codes for F01 / F02 29′ (`l3_video_codes.csv`) — needs tape
-2. ES/AR liveblogs for Egypt / SF / QF (if pages available)
-3. More Guardian path URLs (many 404)
-4. Optional Spain full-path L1 control
-5. Optional publish write-up (blog / X)
+1. Deploy website post (push `website` main when approved)
+2. Human L3 video codes for F01 / F02 29′ (`l3_video_codes.csv`) — needs tape
+3. ES/AR liveblogs for Egypt / SF / QF (if pages available) — low priority
+4. More Guardian path URLs (many 404) — low priority
+5. Optional Spain full-path L1 control
 
 ## Next action
 
-**Either** fill L3 for F01 (and F02 29′) from final video using `coding/L3_VIDEO_SHEET.md`,  
-**or** publish/share `output/writeup_cancherism.md` as the locked claim.
+**Push website `main` to deploy the post** (after user confirm), then either L3 on F01 from tape or stop.
 
 Default if resuming analysis: L3 on F01.

@@ -1,6 +1,7 @@
 # Cancherism: fouls, cards, and the wrong *p*-value
 
 **Working note · 2026-07-25**  
+Published: [rubenfernandezfuertes.com/posts/…](https://rubenfernandezfuertes.com/posts/2026/july/cancherism-fouls-cards-and-the-wrong-p-value.html)  
 Repo: [r-uben/cancherism](https://github.com/r-uben/cancherism)
 
 After Spain beat Argentina in the 2026 World Cup final, a familiar argument appeared in economist circles: official foul rates show no meaningful difference between the finalists; therefore the claim that Argentina played “dirty” is not data-consistent. The sharpest version used tournament-wide fouls per scheduled minute and a Poisson rate test against Spain (*p* ≈ 0.45).
