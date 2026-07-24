@@ -35,6 +35,10 @@ Across Argentina’s eight matches: **217** called fouls (111 ARG, 106 opponents
 
 The viral mid-tournament meme “most fouls, fewest yellows” fits **through Egypt**, not the full path to the final.
 
+![Figure 1. Card rate on called fouls by match](../figures/01_path_card_rates.png)
+
+*Figure 1. Soft notebooks on Jordan and Egypt; by the final Argentina is carded more often than any other path game, and Spain finishes with zero cards on 21 fouls.*
+
 ---
 
 ## 3. Multi-country under-carding (named fouls)
@@ -48,6 +52,10 @@ Consensus is scored by **country family** (UK, ES, FR, DE, IT, IN, AR, …), not
 - **AR:** silent or reverse (Clarín does not call for a yellow here; Olé-side petition narrative runs the other way).
 
 This is the cleanest foul-level exhibit: clocked free kick, no card, multi-country severity language.
+
+![Figure 2. Final minute strip](../figures/02_final_minute_strip.png)
+
+*Figure 2. Grey = called foul, no card; yellow diamonds = foul + card. F01/F02 sit in the first half before the card cascade; Spain’s row has no cards.*
 
 ### F02 — Tagliafico on Yamal (first-half pattern)
 
@@ -79,6 +87,10 @@ He did **not** re-litigate Mac Allister–Olmo or Tagliafico–Yamal for the pub
 ---
 
 ## 5. What the evidence does and does not support
+
+![Figure 3. Analysis depth by match](../figures/03_coverage_matrix.png)
+
+*Figure 3. Honest scope: L1 Opta + BBC path-wide; multi-country panels only F01/F02 (final) and E01 (Egypt aggregate); L3 video empty.*
 
 **Supported (provisional):**
 

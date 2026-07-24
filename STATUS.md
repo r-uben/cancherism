@@ -11,15 +11,19 @@ Last updated: 2026-07-25
 
 ## Stage
 
-**Published as website post (pending site deploy).**  
-HF data + multi-country panels + path-wide minute narration live. Write-up locked
-and mirrored to the personal site. L3 video still empty.
+**Write-up + 3 figures ready; site post updated (pending deploy).**  
+HF data + multi-country panels + path-wide minute narration live. Figures:
+path card rates, final minute strip, coverage matrix. L3 video still empty.
 
 ## Live drafts / artefacts
 
 | Path | Role |
 |------|------|
 | `output/writeup_cancherism.md` | Locked public note (source markdown) |
+| `figures/01_path_card_rates.png` | Path card-rate bars |
+| `figures/02_final_minute_strip.png` | Final foul/card timeline |
+| `figures/03_coverage_matrix.png` | Honest analysis-depth heatmap |
+| `scripts/09_figures.py` | Rebuild figures |
 | Site post | `website/posts/2026/july/cancherism-fouls-cards-and-the-wrong-p-value.html` |
 | `output/multicountry_consensus_summary.md` | Country-family scorecard |
 | `data/analysis/` | **Analysis-ready HF pack** |
@@ -72,14 +76,11 @@ python3 scripts/08_path_minute_narration.py
 
 ## Outstanding TODOs
 
-1. Deploy website post (push `website` main when approved)
-2. Human L3 video codes for F01 / F02 29′ (`l3_video_codes.csv`) — needs tape
-3. ES/AR liveblogs for Egypt / SF / QF (if pages available) — low priority
-4. More Guardian path URLs (many 404) — low priority
-5. Optional Spain full-path L1 control
+1. Deploy website post + figures (push `website` main when approved)
+2. Push cancherism (figures + script + write-up) when approved
+3. Human L3 video codes for F01 / F02 29′ (`l3_video_codes.csv`) — needs tape
+4. Optional Spain full-path L1 control
 
 ## Next action
 
-**Push website `main` to deploy the post** (after user confirm), then either L3 on F01 from tape or stop.
-
-Default if resuming analysis: L3 on F01.
+**Push website `main` to deploy post + figures** (after user confirm).
