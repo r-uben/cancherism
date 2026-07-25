@@ -27,6 +27,7 @@ The design decisions worth knowing:
 from __future__ import annotations
 
 import csv
+import importlib.util
 import sqlite3
 from pathlib import Path
 
@@ -168,6 +169,19 @@ OUTLETS = [
 ]
 
 
+def _load(stem: str):
+    path = Path(__file__).with_name(stem)
+    spec = importlib.util.spec_from_file_location(f"pipeline_{stem[:2]}", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+# The Opta fetch writes minute_raw only ("90'+3"). Every join in this database
+# is on minutes, so parse it once here rather than in each consumer.
+N = _load("08_path_minute_narration.py")
+
+
 def read(path: Path) -> list[dict]:
     if not path.exists():
         return []
@@ -221,7 +235,7 @@ def main() -> None:
         [
             (
                 f"{r['event_id']}_{r['play_id']}", r["event_id"], r["minute_raw"],
-                num(r.get("minute_num")), num(r.get("period"), int),
+                N.parse_minute(r.get("minute_raw") or ""), num(r.get("period"), int),
                 r.get("foul_team"), r.get("foul_player"), r.get("fk_zone"),
                 num(r.get("x")), num(r.get("y")), r.get("text"),
             )
@@ -235,7 +249,8 @@ def main() -> None:
         " VALUES (?,?,?,?,?,?,?)",
         [
             (
-                r["event_id"], r["minute_raw"], num(r.get("minute_num")),
+                r["event_id"], r["minute_raw"],
+                N.parse_minute(r.get("minute_raw") or ""),
                 r["card_type"], r.get("player"), r.get("team"), r.get("text"),
             )
             for r in read(PROC / "tournament_cards.csv")
@@ -330,6 +345,8 @@ def main() -> None:
     ):
         counts[(eid, oid)] = n
 
+    sky_fetched = {p.stem for p in (ROOT / "data/raw/liveblogs/sky").glob("*.json")}
+
     attempts = []
     for eid in known:
         for oid, _n, fam, _lang, scope in OUTLETS:
@@ -342,6 +359,11 @@ def main() -> None:
                 n = 0
             elif n:
                 status, note = "ok", None
+            elif oid == "sky" and eid in sky_fetched:
+                # Page exists, Sky simply ran no blog -- all twelve are
+                # simultaneous final-round group games. Attempted, not published.
+                status = "not_published"
+                note = "match page exists; Sky published no live blog"
             elif scope == "national":
                 status = "not_attempted"
                 note = "national desk; covers own team's matches only"
