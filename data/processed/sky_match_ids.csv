@@ -1,0 +1,103 @@
+event_id,sky_id,date,sky_date,match,sky_title,stage,match_tokens
+760415,549767,2026-06-11,2026-06-11,Mexico v South Africa,Mexico vs S. Africa,Group Stage,2
+760414,549766,2026-06-12,2026-06-12,South Korea v Czechia,Korea Rep vs Czech Rep,Group Stage,2
+760416,549768,2026-06-12,2026-06-12,Canada v Bosnia-Herzegovina,Canada vs Bos&amp;Herz,Group Stage,2
+760417,549769,2026-06-13,2026-06-13,United States v Paraguay,USA vs Paraguay,Group Stage,1
+760419,549771,2026-06-13,2026-06-13,Brazil v Morocco,Brazil vs Morocco,Group Stage,2
+760420,549770,2026-06-13,2026-06-13,Qatar v Switzerland,Qatar vs Switzerland,Group Stage,2
+760418,549772,2026-06-14,2026-06-14,Haiti v Scotland,Haiti vs Scotland,Group Stage,2
+760421,549773,2026-06-14,2026-06-14,Australia v Türkiye,Australia vs Turkey,Group Stage,1
+760422,549774,2026-06-14,2026-06-14,Germany v Curaçao,Germany vs Curacao,Group Stage,2
+760423,549775,2026-06-14,2026-06-15,Ivory Coast v Ecuador,Ivory Coast vs Ecuador,Group Stage,3
+760425,549776,2026-06-14,2026-06-14,Netherlands v Japan,Netherlands vs Japan,Group Stage,2
+760424,549777,2026-06-15,2026-06-15,Sweden v Tunisia,Sweden vs Tunisia,Group Stage,2
+760426,549778,2026-06-15,2026-06-15,Belgium v Egypt,Belgium vs Egypt,Group Stage,2
+760428,549780,2026-06-15,2026-06-15,Spain v Cape Verde,Spain vs Cape Verde,Group Stage,3
+760429,549781,2026-06-15,2026-06-15,Saudi Arabia v Uruguay,Saudi Arabia vs Uruguay,Group Stage,3
+760427,549779,2026-06-16,2026-06-16,Iran v New Zealand,Iran vs New Zealand,Group Stage,3
+760430,549783,2026-06-16,2026-06-16,Iraq v Norway,Iraq vs Norway,Group Stage,2
+760432,549782,2026-06-16,2026-06-16,France v Senegal,France vs Senegal,Group Stage,2
+760431,549785,2026-06-17,2026-06-17,Austria v Jordan,Austria vs Jordan,Group Stage,2
+760433,549784,2026-06-17,2026-06-17,Argentina v Algeria,Argentina vs Algeria,Group Stage,2
+760434,549789,2026-06-17,2026-06-18,Ghana v Panama,Ghana vs Panama,Group Stage,2
+760435,549786,2026-06-17,2026-06-17,Portugal v Congo DR,Portugal vs DR Congo,Group Stage,3
+760437,549788,2026-06-17,2026-06-17,England v Croatia,England vs Croatia,Group Stage,2
+760436,549787,2026-06-18,2026-06-18,Uzbekistan v Colombia,Uzbekistan vs Colombia,Group Stage,2
+760438,549790,2026-06-18,2026-06-18,Czechia v South Africa,Czech Rep vs S. Africa,Group Stage,2
+760439,549791,2026-06-18,2026-06-18,Switzerland v Bosnia-Herzegovina,Switzerland vs Bos&amp;Herz,Group Stage,2
+760440,549792,2026-06-18,2026-06-18,Canada v Qatar,Canada vs Qatar,Group Stage,2
+760441,549793,2026-06-19,2026-06-19,Mexico v South Korea,Mexico vs Korea Rep,Group Stage,2
+760442,549797,2026-06-19,2026-06-19,United States v Australia,USA vs Australia,Group Stage,1
+760445,549795,2026-06-19,2026-06-19,Scotland v Morocco,Scotland vs Morocco,Group Stage,2
+760443,549796,2026-06-20,2026-06-20,Türkiye v Paraguay,Turkey vs Paraguay,Group Stage,1
+760444,549794,2026-06-20,2026-06-20,Brazil v Haiti,Brazil vs Haiti,Group Stage,2
+760447,549800,2026-06-20,2026-06-20,Netherlands v Sweden,Netherlands vs Sweden,Group Stage,2
+760448,549798,2026-06-20,2026-06-20,Germany v Ivory Coast,Germany vs Ivory Coast,Group Stage,3
+760446,549799,2026-06-21,2026-06-21,Ecuador v Curaçao,Ecuador vs Curacao,Group Stage,2
+760449,549801,2026-06-21,2026-06-21,Tunisia v Japan,Tunisia vs Japan,Group Stage,2
+760450,549805,2026-06-21,2026-06-21,Uruguay v Cape Verde,Uruguay vs Cape Verde,Group Stage,3
+760451,549802,2026-06-21,2026-06-21,Belgium v Iran,Belgium vs Iran,Group Stage,2
+760453,549804,2026-06-21,2026-06-21,Spain v Saudi Arabia,Spain vs Saudi Arabia,Group Stage,3
+760452,549803,2026-06-22,2026-06-22,New Zealand v Egypt,New Zealand vs Egypt,Group Stage,3
+760456,549808,2026-06-22,2026-06-22,Argentina v Austria,Argentina vs Austria,Group Stage,2
+760457,549806,2026-06-22,2026-06-22,France v Iraq,France vs Iraq,Group Stage,2
+760454,549807,2026-06-23,2026-06-23,Norway v Senegal,Norway vs Senegal,Group Stage,2
+760455,549809,2026-06-23,2026-06-23,Jordan v Algeria,Jordan vs Algeria,Group Stage,2
+760458,549812,2026-06-23,2026-06-23,England v Ghana,England vs Ghana,Group Stage,2
+760461,549810,2026-06-23,2026-06-23,Portugal v Uzbekistan,Portugal vs Uzbekistan,Group Stage,2
+760459,549811,2026-06-24,2026-06-24,Colombia v Congo DR,Colombia vs DR Congo,Group Stage,3
+760462,549816,2026-06-24,2026-06-24,Bosnia-Herzegovina v Qatar,Bos&amp;Herz vs Qatar,Group Stage,2
+760463,549817,2026-06-24,2026-06-24,Switzerland v Canada,Switzerland vs Canada,Group Stage,2
+760464,549818,2026-06-24,2026-06-24,Morocco v Haiti,Morocco vs Haiti,Group Stage,2
+760465,549819,2026-06-24,2026-06-24,Scotland v Brazil,Scotland vs Brazil,Group Stage,2
+760466,549814,2026-06-25,2026-06-25,South Africa v South Korea,S. Africa vs Korea Rep,Group Stage,2
+760467,549815,2026-06-25,2026-06-25,Czechia v Mexico,Czech Rep vs Mexico,Group Stage,2
+760468,549823,2026-06-25,2026-06-25,Ecuador v Germany,Ecuador vs Germany,Group Stage,2
+760471,549824,2026-06-25,2026-06-26,Japan v Sweden,Japan vs Sweden,Group Stage,2
+760472,549825,2026-06-25,2026-06-26,Tunisia v Netherlands,Tunisia vs Netherlands,Group Stage,2
+760473,549822,2026-06-25,2026-06-25,Curaçao v Ivory Coast,Curacao vs Ivory Coast,Group Stage,3
+760469,549820,2026-06-26,2026-06-26,Paraguay v Australia,Paraguay vs Australia,Group Stage,2
+760474,549830,2026-06-26,2026-06-26,Senegal v Iraq,Senegal vs Iraq,Group Stage,2
+760475,549831,2026-06-26,2026-06-26,Norway v France,Norway vs France,Group Stage,2
+760476,549826,2026-06-27,2026-06-27,Egypt v Iran,Egypt vs Iran,Group Stage,2
+760477,549827,2026-06-27,2026-06-27,New Zealand v Belgium,New Zealand vs Belgium,Group Stage,3
+760478,549828,2026-06-27,2026-06-27,Cape Verde v Saudi Arabia,Cape Verde vs Saudi Arabia,Group Stage,4
+760479,549829,2026-06-27,2026-06-27,Uruguay v Spain,Uruguay vs Spain,Group Stage,2
+760480,549836,2026-06-27,2026-06-27,Croatia v Ghana,Croatia vs Ghana,Group Stage,2
+760481,549835,2026-06-27,2026-06-28,Colombia v Portugal,Colombia vs Portugal,Group Stage,2
+760482,549834,2026-06-27,2026-06-28,Congo DR v Uzbekistan,DR Congo vs Uzbekistan,Group Stage,3
+760485,549837,2026-06-27,2026-06-27,Panama v England,Panama vs England,Group Stage,2
+760483,549833,2026-06-28,2026-06-28,Jordan v Argentina,Jordan vs Argentina,Group Stage,2
+760484,549832,2026-06-28,2026-06-28,Algeria v Austria,Algeria vs Austria,Group Stage,2
+760486,549838,2026-06-28,2026-06-28,South Africa v Canada,S. Africa vs Canada,Round of 32,2
+760487,549839,2026-06-29,2026-06-29,Brazil v Japan,Brazil vs Japan,Round of 32,2
+760489,549840,2026-06-29,2026-06-29,Germany v Paraguay,Germany vs Paraguay,Round of 32,2
+760488,549841,2026-06-30,2026-06-30,Netherlands v Morocco,Netherlands vs Morocco,Round of 32,2
+760490,549843,2026-06-30,2026-06-30,Ivory Coast v Norway,Ivory Coast vs Norway,Round of 32,3
+760492,549844,2026-06-30,2026-06-30,France v Sweden,France vs Sweden,Round of 32,2
+760491,549842,2026-07-01,2026-07-01,Mexico v Ecuador,Mexico vs Ecuador,Round of 32,2
+760493,549846,2026-07-01,2026-07-01,Belgium v Senegal,Belgium vs Senegal,Round of 32,2
+760495,549847,2026-07-01,2026-07-01,England v Congo DR,England vs DR Congo,Round of 32,3
+760494,549845,2026-07-02,2026-07-02,United States v Bosnia-Herzegovina,USA vs Bos&amp;Herz,Round of 32,1
+760496,549850,2026-07-02,2026-07-03,Portugal v Croatia,Portugal vs Croatia,Round of 32,2
+760497,549849,2026-07-02,2026-07-02,Spain v Austria,Spain vs Austria,Round of 32,2
+760498,549848,2026-07-03,2026-07-03,Switzerland v Algeria,Switzerland vs Algeria,Round of 32,2
+760499,549851,2026-07-03,2026-07-03,Australia v Egypt,Australia vs Egypt,Round of 32,2
+760500,549852,2026-07-03,2026-07-03,Argentina v Cape Verde,Argentina vs Cape Verde,Round of 32,3
+760501,549853,2026-07-04,2026-07-04,Colombia v Ghana,Colombia vs Ghana,Round of 32,2
+760502,549854,2026-07-04,2026-07-04,Canada v Morocco,Canada vs Morocco,Round of 16,2
+760503,549855,2026-07-04,2026-07-04,Paraguay v France,Paraguay vs France,Round of 16,2
+760504,549856,2026-07-05,2026-07-05,Brazil v Norway,Brazil vs Norway,Round of 16,2
+760505,549857,2026-07-06,2026-07-06,Mexico v England,Mexico vs England,Round of 16,2
+760506,549858,2026-07-06,2026-07-06,Portugal v Spain,Portugal vs Spain,Round of 16,2
+760507,549859,2026-07-07,2026-07-07,United States v Belgium,USA vs Belgium,Round of 16,1
+760508,549860,2026-07-07,2026-07-07,Switzerland v Colombia,Switzerland vs Colombia,Round of 16,2
+760509,549861,2026-07-07,2026-07-07,Argentina v Egypt,Argentina vs Egypt,Round of 16,2
+760510,549862,2026-07-09,2026-07-09,France v Morocco,France vs Morocco,Quarterfinals,2
+760511,549863,2026-07-10,2026-07-10,Spain v Belgium,Spain vs Belgium,Quarterfinals,2
+760512,549864,2026-07-11,2026-07-11,Norway v England,Norway vs England,Quarterfinals,2
+760513,549865,2026-07-12,2026-07-12,Argentina v Switzerland,Argentina vs Switzerland,Quarterfinals,2
+760514,549866,2026-07-14,2026-07-14,France v Spain,France vs Spain,Semifinals,2
+760515,549867,2026-07-15,2026-07-15,England v Argentina,England vs Argentina,Semifinals,2
+760516,549868,2026-07-18,2026-07-18,France v England,France vs England,3rd-Place Match,2
+760517,549869,2026-07-19,2026-07-19,Spain v Argentina,Spain vs Argentina,Final,2
