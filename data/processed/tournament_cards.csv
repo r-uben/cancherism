@@ -1,0 +1,284 @@
+event_id,match,date,minute_raw,card_type,player,team,text
+760415,RSA @ MEX,2026-06-11,17',yellow-card,Teboho Mokoena,South Africa,Teboho Mokoena (South Africa) is shown the yellow card for a bad foul.
+760415,RSA @ MEX,2026-06-11,23',yellow-card,Brian Gutiérrez,Mexico,Brian Gutiérrez (Mexico) is shown the yellow card for a bad foul.
+760415,RSA @ MEX,2026-06-11,49',red-card,Yaya Sithole,South Africa,Yaya Sithole (South Africa) is shown the red card.
+760415,RSA @ MEX,2026-06-11,74',yellow-card,Nkosinathi Sibisi,South Africa,Nkosinathi Sibisi (South Africa) is shown the yellow card for a bad foul.
+760415,RSA @ MEX,2026-06-11,84',red-card,Themba Zwane,South Africa,Themba Zwane (South Africa) is shown the red card for violent conduct.
+760415,RSA @ MEX,2026-06-11,90'+2',red-card,César Montes,Mexico,César Montes (Mexico) is shown the red card.
+760414,CZE @ KOR,2026-06-12,90'+6',yellow-card,Lee Gi-Hyuk,Korea Republic,Lee Gi-Hyuk (Korea Republic) is shown the yellow card for a bad foul.
+760416,BIH @ CAN,2026-06-12,11',yellow-card,Alistair Johnston,Canada,Alistair Johnston (Canada) is shown the yellow card for a bad foul.
+760416,BIH @ CAN,2026-06-12,45',yellow-card,Ermedin Demirovic,Bosnia and Herzegovina,Ermedin Demirovic (Bosnia and Herzegovina) is shown the yellow card for a bad foul.
+760416,BIH @ CAN,2026-06-12,45'+1',yellow-card,Jovo Lukic,Bosnia and Herzegovina,Jovo Lukic (Bosnia and Herzegovina) is shown the yellow card for a bad foul.
+760416,BIH @ CAN,2026-06-12,53',yellow-card,Luc De Fougerolles,Canada,Luc De Fougerolles (Canada) is shown the yellow card for a bad foul.
+760416,BIH @ CAN,2026-06-12,90'+3',yellow-card,Nikola Katic,Bosnia and Herzegovina,Nikola Katic (Bosnia and Herzegovina) is shown the yellow card for a bad foul.
+760417,PAR @ USA,2026-06-13,10',yellow-card,Juan José Cáceres,Paraguay,Juan José Cáceres (Paraguay) is shown the yellow card for a bad foul.
+760417,PAR @ USA,2026-06-13,53',yellow-card,Miguel Almirón,Paraguay,Miguel Almirón (Paraguay) is shown the yellow card.
+760417,PAR @ USA,2026-06-13,59',yellow-card,Tyler Adams,USA,Tyler Adams (USA) is shown the yellow card for a bad foul.
+760417,PAR @ USA,2026-06-13,79',yellow-card,Diego Gómez,Paraguay,Diego Gómez (Paraguay) is shown the yellow card for a bad foul.
+760417,PAR @ USA,2026-06-13,88',yellow-card,Álex Arce,Paraguay,Álex Arce (Paraguay) is shown the yellow card for a bad foul.
+760417,PAR @ USA,2026-06-13,90'+3',yellow-card,Júnior Alonso,Paraguay,Júnior Alonso (Paraguay) is shown the yellow card for a bad foul.
+760419,MAR @ BRA,2026-06-13,37',yellow-card,Casemiro,Brazil,Casemiro (Brazil) is shown the yellow card for a bad foul.
+760419,MAR @ BRA,2026-06-13,43',yellow-card,Roger Ibañez,Brazil,Roger Ibañez (Brazil) is shown the yellow card for a bad foul.
+760420,SUI @ QAT,2026-06-13,16',yellow-card,Mahmoud Abunada,Qatar,Mahmoud Abunada (Qatar) is shown the yellow card.
+760420,SUI @ QAT,2026-06-13,23',yellow-card,Jassem Gaber,Qatar,Jassem Gaber (Qatar) is shown the yellow card for a bad foul.
+760420,SUI @ QAT,2026-06-13,42',yellow-card,Denis Zakaria,Switzerland,Denis Zakaria (Switzerland) is shown the yellow card for a bad foul.
+760418,SCO @ HAI,2026-06-14,39',yellow-card,Jean-Ricner Bellegarde,Haiti,Jean-Ricner Bellegarde (Haiti) is shown the yellow card for a bad foul.
+760418,SCO @ HAI,2026-06-14,46',yellow-card,Aaron Hickey,Scotland,Aaron Hickey (Scotland) is shown the yellow card for a bad foul.
+760418,SCO @ HAI,2026-06-14,90'+1',yellow-card,Findlay Curtis,Scotland,Findlay Curtis (Scotland) is shown the yellow card for a bad foul.
+760418,SCO @ HAI,2026-06-14,90'+5',yellow-card,Kenny McLean,Scotland,Kenny McLean (Scotland) is shown the yellow card for a bad foul.
+760421,TUR @ AUS,2026-06-14,86',yellow-card,n,Türkiye,Yunus Akgün (Türkiye) is shown the yellow card for a bad foul.
+760423,ECU @ CIV,2026-06-14,28',yellow-card,Seko Fofana,Côte d'Ivoire,Seko Fofana (Côte d'Ivoire) is shown the yellow card for a bad foul.
+760423,ECU @ CIV,2026-06-14,38',yellow-card,Franck Kessie,Côte d'Ivoire,Franck Kessie (Côte d'Ivoire) is shown the yellow card for a bad foul.
+760423,ECU @ CIV,2026-06-14,40',yellow-card,Guéla Doué,Côte d'Ivoire,Guéla Doué (Côte d'Ivoire) is shown the yellow card for a bad foul.
+760423,ECU @ CIV,2026-06-14,73',yellow-card,Jackson Porozo,Ecuador,Jackson Porozo (Ecuador) is shown the yellow card for a bad foul.
+760425,JPN @ NED,2026-06-14,61',yellow-card,Crysencio Summerville,Netherlands,Crysencio Summerville (Netherlands) is shown the yellow card for a bad foul.
+760425,JPN @ NED,2026-06-14,83',yellow-card,Memphis Depay,Netherlands,Memphis Depay (Netherlands) is shown the yellow card for a bad foul.
+760425,JPN @ NED,2026-06-14,90'+1',yellow-card,Micky van de Ven,Netherlands,Micky van de Ven (Netherlands) is shown the yellow card for a bad foul.
+760424,TUN @ SWE,2026-06-15,54',yellow-card,Rani Khedira,Tunisia,Rani Khedira (Tunisia) is shown the yellow card for a bad foul.
+760426,EGY @ BEL,2026-06-15,13',yellow-card,Marwan Attia,Egypt,Marwan Attia (Egypt) is shown the yellow card for a bad foul.
+760426,EGY @ BEL,2026-06-15,14',yellow-card,Timothy Castagne,Belgium,Timothy Castagne (Belgium) is shown the yellow card for a bad foul.
+760426,EGY @ BEL,2026-06-15,34',yellow-card,Ahmed Fatouh,Egypt,Ahmed Fatouh (Egypt) is shown the yellow card for a bad foul.
+760426,EGY @ BEL,2026-06-15,75',yellow-card,Maxim De Cuyper,Belgium,Maxim De Cuyper (Belgium) is shown the yellow card for a bad foul.
+760428,CPV @ ESP,2026-06-15,16',yellow-card,Sidny Cabral,Cabo Verde,Sidny Cabral (Cabo Verde) is shown the yellow card for a bad foul.
+760428,CPV @ ESP,2026-06-15,90'+3',yellow-card,Pedri,Spain,Pedri (Spain) is shown the yellow card for a bad foul.
+760429,URU @ KSA,2026-06-15,44',yellow-card,Abdulelah Al Amri,Saudi Arabia,Abdulelah Al Amri (Saudi Arabia) is shown the yellow card for a bad foul.
+760427,NZL @ IRN,2026-06-16,89',yellow-card,Ehsan Hajisafi,IR Iran,Ehsan Hajisafi (IR Iran) is shown the yellow card for a bad foul.
+760430,NOR @ IRQ,2026-06-16,86',yellow-card,Zaid Tahseen,Iraq,Zaid Tahseen (Iraq) is shown the yellow card for a bad foul.
+760431,JOR @ AUT,2026-06-17,77',yellow-card,Marcel Sabitzer,Austria,Marcel Sabitzer (Austria) is shown the yellow card.
+760434,PAN @ GHA,2026-06-17,16',yellow-card,Caleb Yirenkyi,Ghana,Caleb Yirenkyi (Ghana) is shown the yellow card for a bad foul.
+760434,PAN @ GHA,2026-06-17,72',yellow-card,César Blackman,Panama,César Blackman (Panama) is shown the yellow card for a bad foul.
+760434,PAN @ GHA,2026-06-17,90'+9',yellow-card,Carlos Harvey,Panama,Carlos Harvey (Panama) is shown the yellow card for a bad foul.
+760435,COD @ POR,2026-06-17,13',yellow-card,Bernardo Silva,Portugal,Bernardo Silva (Portugal) is shown the yellow card for a bad foul.
+760435,COD @ POR,2026-06-17,32',yellow-card,Chancel Mbemba,Congo DR,Chancel Mbemba (Congo DR) is shown the yellow card for a bad foul.
+760435,COD @ POR,2026-06-17,88',yellow-card,Nélson Semedo,Portugal,Nélson Semedo (Portugal) is shown the yellow card for a bad foul.
+760435,COD @ POR,2026-06-17,90'+2',yellow-card,Tomás Araújo,Portugal,Tomás Araújo (Portugal) is shown the yellow card for a bad foul.
+760436,COL @ UZB,2026-06-18,7',yellow-card,Johan Mojica,Colombia,Johan Mojica (Colombia) is shown the yellow card for a bad foul.
+760436,COL @ UZB,2026-06-18,34',yellow-card,Abdukodir Khusanov,Uzbekistan,Abdukodir Khusanov (Uzbekistan) is shown the yellow card for a bad foul.
+760438,RSA @ CZE,2026-06-18,33',yellow-card,Teboho Mokoena,South Africa,Teboho Mokoena (South Africa) is shown the yellow card for a bad foul.
+760438,RSA @ CZE,2026-06-18,40',yellow-card,Thalente Mbatha,South Africa,Thalente Mbatha (South Africa) is shown the yellow card for a bad foul.
+760438,RSA @ CZE,2026-06-18,75',yellow-card,Ladislav Krejcí,Czechia,Ladislav Krejcí (Czechia) is shown the yellow card for a bad foul.
+760439,BIH @ SUI,2026-06-18,59',yellow-card,Amar Dedic,Bosnia and Herzegovina,Amar Dedic (Bosnia and Herzegovina) is shown the yellow card for a bad foul.
+760439,BIH @ SUI,2026-06-18,61',yellow-card,Edin Dzeko,Bosnia and Herzegovina,Edin Dzeko (Bosnia and Herzegovina) is shown the yellow card for a bad foul.
+760439,BIH @ SUI,2026-06-18,65',yellow-card,Nico Elvedi,Switzerland,Nico Elvedi (Switzerland) is shown the yellow card for a bad foul.
+760439,BIH @ SUI,2026-06-18,80',red-card,Tarik Muharemovic,Bosnia and Herzegovina,Tarik Muharemovic (Bosnia and Herzegovina) is shown the red card.
+760440,QAT @ CAN,2026-06-18,9',yellow-card,Derek Cornelius,Canada,Derek Cornelius (Canada) is shown the yellow card for a bad foul.
+760440,QAT @ CAN,2026-06-18,33',red-card,Homam El Amin,Qatar,Homam El Amin (Qatar) is shown the red card.
+760440,QAT @ CAN,2026-06-18,53',red-card,Assim Madibo,Qatar,Assim Madibo (Qatar) is shown the red card.
+760440,QAT @ CAN,2026-06-18,62',yellow-card,Ahmed Fathy,Qatar,Ahmed Fathy (Qatar) is shown the yellow card for a bad foul.
+760441,KOR @ MEX,2026-06-19,4',yellow-card,Lee Kang-In,Korea Republic,Lee Kang-In (Korea Republic) is shown the yellow card for a bad foul.
+760441,KOR @ MEX,2026-06-19,58',yellow-card,Paik Seung-Ho,Korea Republic,Paik Seung-Ho (Korea Republic) is shown the yellow card for a bad foul.
+760442,AUS @ USA,2026-06-19,16',yellow-card,Jordan Bos,Australia,Jordan Bos (Australia) is shown the yellow card for a bad foul.
+760442,AUS @ USA,2026-06-19,32',yellow-card,Alessandro Circati,Australia,Alessandro Circati (Australia) is shown the yellow card for a bad foul.
+760442,AUS @ USA,2026-06-19,56',yellow-card,Antonee Robinson,USA,Antonee Robinson (USA) is shown the yellow card for a bad foul.
+760442,AUS @ USA,2026-06-19,88',yellow-card,Harry Souttar,Australia,Harry Souttar (Australia) is shown the yellow card.
+760442,AUS @ USA,2026-06-19,89',yellow-card,Folarin Balogun,USA,Folarin Balogun (USA) is shown the yellow card.
+760442,AUS @ USA,2026-06-19,89',yellow-card,Jacob Italiano,Australia,Jacob Italiano (Australia) is shown the yellow card.
+760442,AUS @ USA,2026-06-19,90'+3',yellow-card,Chris Richards,USA,Chris Richards (USA) is shown the yellow card for a bad foul.
+760445,MAR @ SCO,2026-06-19,23',yellow-card,Issa Diop,Morocco,Issa Diop (Morocco) is shown the yellow card for a bad foul.
+760445,MAR @ SCO,2026-06-19,65',yellow-card,Andy Robertson,Scotland,Andy Robertson (Scotland) is shown the yellow card for a bad foul.
+760443,PAR @ TUR,2026-06-20,4',yellow-card,Matías Galarza,Paraguay,Matías Galarza (Paraguay) is shown the yellow card for a bad foul.
+760443,PAR @ TUR,2026-06-20,45'+3',red-card,Miguel Almirón,Paraguay,Miguel Almirón (Paraguay) is shown the red card.
+760443,PAR @ TUR,2026-06-20,71',yellow-card,Eren Elmali,Türkiye,Eren Elmali (Türkiye) is shown the yellow card for a bad foul.
+760444,HAI @ BRA,2026-06-20,4',yellow-card,Carlens Arcus,Haiti,Carlens Arcus (Haiti) is shown the yellow card for a bad foul.
+760444,HAI @ BRA,2026-06-20,45'+4',yellow-card,Frantzdy Pierrot,Haiti,Frantzdy Pierrot (Haiti) is shown the yellow card for a bad foul.
+760444,HAI @ BRA,2026-06-20,65',yellow-card,Douglas Santos,Brazil,Douglas Santos (Brazil) is shown the yellow card for a bad foul.
+760444,HAI @ BRA,2026-06-20,72',yellow-card,Danley Jean Jacques,Haiti,Danley Jean Jacques (Haiti) is shown the yellow card for a bad foul.
+760447,SWE @ NED,2026-06-20,53',yellow-card,Gabriel Gudmundsson,Sweden,Gabriel Gudmundsson (Sweden) is shown the yellow card for a bad foul.
+760447,SWE @ NED,2026-06-20,75',yellow-card,Yasin Ayari,Sweden,Yasin Ayari (Sweden) is shown the yellow card for a bad foul.
+760447,SWE @ NED,2026-06-20,80',yellow-card,Lucas Bergvall,Sweden,Lucas Bergvall (Sweden) is shown the yellow card for a bad foul.
+760446,CUW @ ECU,2026-06-21,38',yellow-card,Jordy Alcívar,Ecuador,Jordy Alcívar (Ecuador) is shown the yellow card for a bad foul.
+760446,CUW @ ECU,2026-06-21,39',yellow-card,Leandro Bacuna,Curaçao,Leandro Bacuna (Curaçao) is shown the yellow card for a bad foul.
+760446,CUW @ ECU,2026-06-21,53',yellow-card,Juninho Bacuna,Curaçao,Juninho Bacuna (Curaçao) is shown the yellow card for a bad foul.
+760446,CUW @ ECU,2026-06-21,56',yellow-card,Livano Comenencia,Curaçao,Livano Comenencia (Curaçao) is shown the yellow card for a bad foul.
+760446,CUW @ ECU,2026-06-21,75',yellow-card,Juriën Gaari,Curaçao,Juriën Gaari (Curaçao) is shown the yellow card for a bad foul.
+760446,CUW @ ECU,2026-06-21,90'+1',yellow-card,Gervane Kastaneer,Curaçao,Gervane Kastaneer (Curaçao) is shown the yellow card for a bad foul.
+760450,CPV @ URU,2026-06-21,5',yellow-card,Sidny Cabral,Cabo Verde,Sidny Cabral (Cabo Verde) is shown the yellow card for a bad foul.
+760450,CPV @ URU,2026-06-21,20',yellow-card,Rodrigo Bentancur,Uruguay,Rodrigo Bentancur (Uruguay) is shown the yellow card for a bad foul.
+760450,CPV @ URU,2026-06-21,58',yellow-card,Mathías Olivera,Uruguay,Mathías Olivera (Uruguay) is shown the yellow card for a bad foul.
+760450,CPV @ URU,2026-06-21,90'+3',yellow-card,Diney Borges,Cabo Verde,Diney Borges (Cabo Verde) is shown the yellow card for a bad foul.
+760451,IRN @ BEL,2026-06-21,3',yellow-card,Romelu Lukaku,Belgium,Romelu Lukaku (Belgium) is shown the yellow card for a bad foul.
+760451,IRN @ BEL,2026-06-21,33',yellow-card,Saeid Ezatolahi,IR Iran,Saeid Ezatolahi (IR Iran) is shown the yellow card for a bad foul.
+760451,IRN @ BEL,2026-06-21,66',red-card,Nathan Ngoy,Belgium,Nathan Ngoy (Belgium) is shown the red card.
+760453,KSA @ ESP,2026-06-21,30',yellow-card,Salem Al Dawsari,Saudi Arabia,Salem Al Dawsari (Saudi Arabia) is shown the yellow card for a bad foul.
+760453,KSA @ ESP,2026-06-21,60',yellow-card,Mohamed Kanno,Saudi Arabia,Mohamed Kanno (Saudi Arabia) is shown the yellow card for a bad foul.
+760452,EGY @ NZL,2026-06-22,17',yellow-card,Mohanad Lasheen,Egypt,Mohanad Lasheen (Egypt) is shown the yellow card for a bad foul.
+760452,EGY @ NZL,2026-06-22,20',yellow-card,Sarpreet Singh,New Zealand,Sarpreet Singh (New Zealand) is shown the yellow card for a bad foul.
+760452,EGY @ NZL,2026-06-22,34',yellow-card,Callum McCowatt,New Zealand,Callum McCowatt (New Zealand) is shown the yellow card for a bad foul.
+760456,AUT @ ARG,2026-06-22,40',yellow-card,Stefan Posch,Austria,Stefan Posch (Austria) is shown the yellow card.
+760456,AUT @ ARG,2026-06-22,76',yellow-card,Facundo Medina,Argentina,Facundo Medina (Argentina) is shown the yellow card.
+760456,AUT @ ARG,2026-06-22,76',yellow-card,Konrad Laimer,Austria,Konrad Laimer (Austria) is shown the yellow card.
+760456,AUT @ ARG,2026-06-22,90'+2',yellow-card,Leandro Paredes,Argentina,Leandro Paredes (Argentina) is shown the yellow card for a bad foul.
+760457,IRQ @ FRA,2026-06-22,6',yellow-card,Amir Al Ammari,Iraq,Amir Al Ammari (Iraq) is shown the yellow card for a bad foul.
+760455,ALG @ JOR,2026-06-23,44',yellow-card,Ramiz Zerrouki,Algeria,Ramiz Zerrouki (Algeria) is shown the yellow card for a bad foul.
+760455,ALG @ JOR,2026-06-23,64',yellow-card,Husam Abu Dahab,Jordan,Husam Abu Dahab (Jordan) is shown the yellow card for a bad foul.
+760458,GHA @ ENG,2026-06-23,41',yellow-card,Declan Rice,England,Declan Rice (England) is shown the yellow card for a bad foul.
+760458,GHA @ ENG,2026-06-23,60',yellow-card,Iñaki Williams,Ghana,Iñaki Williams (Ghana) is shown the yellow card for a bad foul.
+760460,CRO @ PAN,2026-06-23,61',yellow-card,Yoel Bárcenas,Panama,Yoel Bárcenas (Panama) is shown the yellow card for a bad foul.
+760460,CRO @ PAN,2026-06-23,90'+2',yellow-card,Petar Sucic,Croatia,Petar Sucic (Croatia) is shown the yellow card for a bad foul.
+760461,UZB @ POR,2026-06-23,14',yellow-card,Odiljon Khamrobekov,Uzbekistan,Odiljon Khamrobekov (Uzbekistan) is shown the yellow card for a bad foul.
+760461,UZB @ POR,2026-06-23,68',yellow-card,Renato Veiga,Portugal,Renato Veiga (Portugal) is shown the yellow card for a bad foul.
+760459,COD @ COL,2026-06-24,56',yellow-card,Jhon Lucumí,Colombia,Jhon Lucumí (Colombia) is shown the yellow card for a bad foul.
+760459,COD @ COL,2026-06-24,90'+3',yellow-card,Charles Pickel,Congo DR,Charles Pickel (Congo DR) is shown the yellow card.
+760459,COD @ COL,2026-06-24,90'+4',yellow-card,Jefferson Lerma,Colombia,Jefferson Lerma (Colombia) is shown the yellow card for a bad foul.
+760462,QAT @ BIH,2026-06-24,78',yellow-card,Ahmed Fathy,Qatar,Ahmed Fathy (Qatar) is shown the yellow card for a bad foul.
+760462,QAT @ BIH,2026-06-24,82',yellow-card,Ermin Mahmic,Bosnia and Herzegovina,Ermin Mahmic (Bosnia and Herzegovina) is shown the yellow card for excessive celebration.
+760463,CAN @ SUI,2026-06-24,32',yellow-card,Cyle Larin,Canada,Cyle Larin (Canada) is shown the yellow card.
+760463,CAN @ SUI,2026-06-24,32',yellow-card,Granit Xhaka,Switzerland,Granit Xhaka (Switzerland) is shown the yellow card.
+760463,CAN @ SUI,2026-06-24,87',yellow-card,Liam Millar,Canada,Liam Millar (Canada) is shown the yellow card for a bad foul.
+760464,HAI @ MAR,2026-06-24,79',yellow-card,Johny Placide,Haiti,Johny Placide (Haiti) is shown the yellow card.
+760464,HAI @ MAR,2026-06-24,80',yellow-card,Duckens Nazon,Haiti,Duckens Nazon (Haiti) is shown the yellow card.
+760464,HAI @ MAR,2026-06-24,90'+3',yellow-card,Josué Casimir,Haiti,Josué Casimir (Haiti) is shown the yellow card for a bad foul.
+760465,BRA @ SCO,2026-06-24,62',yellow-card,Danilo,Brazil,Danilo (Brazil) is shown the yellow card for a bad foul.
+760465,BRA @ SCO,2026-06-24,82',yellow-card,Fabinho,Brazil,Fabinho (Brazil) is shown the yellow card for a bad foul.
+760465,BRA @ SCO,2026-06-24,89',yellow-card,Ryan Christie,Scotland,Ryan Christie (Scotland) is shown the yellow card for a bad foul.
+760466,KOR @ RSA,2026-06-25,73',yellow-card,Aubrey Modiba,South Africa,Aubrey Modiba (South Africa) is shown the yellow card for a bad foul.
+760466,KOR @ RSA,2026-06-25,79',yellow-card,Cho Gue-Sung,Korea Republic,Cho Gue-Sung (Korea Republic) is shown the yellow card for a bad foul.
+760467,MEX @ CZE,2026-06-25,64',yellow-card,Edson Álvarez,Mexico,Edson Álvarez (Mexico) is shown the yellow card for a bad foul.
+760468,GER @ ECU,2026-06-25,43',yellow-card,Piero Hincapié,Ecuador,Piero Hincapié (Ecuador) is shown the yellow card for a bad foul.
+760468,GER @ ECU,2026-06-25,44',yellow-card,Aleksandar Pavlovic,Germany,Aleksandar Pavlovic (Germany) is shown the yellow card for a bad foul.
+760468,GER @ ECU,2026-06-25,50',yellow-card,Alan Franco,Ecuador,Alan Franco (Ecuador) is shown the yellow card.
+760468,GER @ ECU,2026-06-25,89',yellow-card,Gonzalo Plata,Ecuador,Gonzalo Plata (Ecuador) is shown the yellow card for a bad foul.
+760471,SWE @ JPN,2026-06-25,32',yellow-card,Isak Hien,Sweden,Isak Hien (Sweden) is shown the yellow card for a bad foul.
+760471,SWE @ JPN,2026-06-25,77',yellow-card,Shogo Taniguchi,Japan,Shogo Taniguchi (Japan) is shown the yellow card for a bad foul.
+760471,SWE @ JPN,2026-06-25,85',yellow-card,Viktor Gyökeres,Sweden,Viktor Gyökeres (Sweden) is shown the yellow card for a bad foul.
+760473,CIV @ CUW,2026-06-25,35',yellow-card,Nicolas Pépé,Côte d'Ivoire,Nicolas Pépé (Côte d'Ivoire) is shown the yellow card for a bad foul.
+760473,CIV @ CUW,2026-06-25,75',yellow-card,Juninho Bacuna,Curaçao,Juninho Bacuna (Curaçao) is shown the yellow card for a bad foul.
+760473,CIV @ CUW,2026-06-25,83',yellow-card,Gervane Kastaneer,Curaçao,Gervane Kastaneer (Curaçao) is shown the yellow card for a bad foul.
+760469,AUS @ PAR,2026-06-26,46',yellow-card,Jackson Irvine,Australia,Jackson Irvine (Australia) is shown the yellow card for a bad foul.
+760469,AUS @ PAR,2026-06-26,77',yellow-card,Diego Gómez,Paraguay,Diego Gómez (Paraguay) is shown the yellow card for a bad foul.
+760470,USA @ TUR,2026-06-26,19',yellow-card,Sebastian Berhalter,USA,Sebastian Berhalter (USA) is shown the yellow card for a bad foul.
+760474,IRQ @ SEN,2026-06-26,13',red-card,Rebin Sulaka,Iraq,Rebin Sulaka (Iraq) is shown the red card.
+760474,IRQ @ SEN,2026-06-26,18',yellow-card,Abdoulaye Seck,Senegal,Abdoulaye Seck (Senegal) is shown the yellow card for a bad foul.
+760474,IRQ @ SEN,2026-06-26,75',yellow-card,Amir Al Ammari,Iraq,Amir Al Ammari (Iraq) is shown the yellow card for a bad foul.
+760474,IRQ @ SEN,2026-06-26,81',yellow-card,Pape Gueye,Senegal,Pape Gueye (Senegal) is shown the yellow card for a bad foul.
+760474,IRQ @ SEN,2026-06-26,90',yellow-card,Merchas Doski,Iraq,Merchas Doski (Iraq) is shown the yellow card for a bad foul.
+760475,FRA @ NOR,2026-06-26,10',yellow-card,Patrick Berg,Norway,Patrick Berg (Norway) is shown the yellow card for a bad foul.
+760475,FRA @ NOR,2026-06-26,74',yellow-card,Aurélien Tchouaméni,France,Aurélien Tchouaméni (France) is shown the yellow card for a bad foul.
+760476,IRN @ EGY,2026-06-27,19',yellow-card,Hossein Kanani,IR Iran,Hossein Kanani (IR Iran) is shown the yellow card for a bad foul.
+760476,IRN @ EGY,2026-06-27,20',yellow-card,Mahmoud Saber,Egypt,Mahmoud Saber (Egypt) is shown the yellow card for a bad foul.
+760476,IRN @ EGY,2026-06-27,42',yellow-card,Yasser Ibrahim,Egypt,Yasser Ibrahim (Egypt) is shown the yellow card for a bad foul.
+760476,IRN @ EGY,2026-06-27,43',yellow-card,Ali Nemati,IR Iran,Ali Nemati (IR Iran) is shown the yellow card for a bad foul.
+760476,IRN @ EGY,2026-06-27,79',yellow-card,Saeid Ezatolahi,IR Iran,Saeid Ezatolahi (IR Iran) is shown the yellow card for a bad foul.
+760476,IRN @ EGY,2026-06-27,90'+2',yellow-card,Mohanad Lasheen,Egypt,Mohanad Lasheen (Egypt) is shown the yellow card for a bad foul.
+760476,IRN @ EGY,2026-06-27,90'+4',yellow-card,Shoja Khalilzadeh,IR Iran,Shoja Khalilzadeh (IR Iran) is shown the yellow card for excessive celebration.
+760477,BEL @ NZL,2026-06-27,46',yellow-card,Marko Stamenic,New Zealand,Marko Stamenic (New Zealand) is shown the yellow card for a bad foul.
+760477,BEL @ NZL,2026-06-27,56',yellow-card,Elijah Just,New Zealand,Elijah Just (New Zealand) is shown the yellow card for a bad foul.
+760478,KSA @ CPV,2026-06-27,4',yellow-card,Saud Abdulhamid,Saudi Arabia,Saud Abdulhamid (Saudi Arabia) is shown the yellow card for a bad foul.
+760478,KSA @ CPV,2026-06-27,8',yellow-card,Wagner Pina,Cabo Verde,Wagner Pina (Cabo Verde) is shown the yellow card for a bad foul.
+760478,KSA @ CPV,2026-06-27,67',yellow-card,Nasser Al Dawsari,Saudi Arabia,Nasser Al Dawsari (Saudi Arabia) is shown the yellow card for a bad foul.
+760478,KSA @ CPV,2026-06-27,90'+3',yellow-card,Feras Al Brikan,Saudi Arabia,Feras Al Brikan (Saudi Arabia) is shown the yellow card for a bad foul.
+760479,ESP @ URU,2026-06-27,46',yellow-card,Álex Baena,Spain,Álex Baena (Spain) is shown the yellow card for a bad foul.
+760479,ESP @ URU,2026-06-27,54',yellow-card,Juan Manuel Sanabria,Uruguay,Juan Manuel Sanabria (Uruguay) is shown the yellow card for a bad foul.
+760479,ESP @ URU,2026-06-27,58',yellow-card,Guillermo Varela,Uruguay,Guillermo Varela (Uruguay) is shown the yellow card.
+760479,ESP @ URU,2026-06-27,90'+3',yellow-card,Nicolás de la Cruz,Uruguay,Nicolás de la Cruz (Uruguay) is shown the yellow card for a bad foul.
+760479,ESP @ URU,2026-06-27,90'+5',red-card,Agustín Canobbio,Uruguay,Agustín Canobbio (Uruguay) is shown the red card.
+760480,GHA @ CRO,2026-06-27,68',yellow-card,Ivan Perisic,Croatia,Ivan Perisic (Croatia) is shown the yellow card for a bad foul.
+760480,GHA @ CRO,2026-06-27,90'+4',yellow-card,Kojo Peprah Oppong,Ghana,Kojo Peprah Oppong (Ghana) is shown the yellow card for a bad foul.
+760481,POR @ COL,2026-06-27,86',yellow-card,Gustavo Puerta,Colombia,Gustavo Puerta (Colombia) is shown the yellow card for a bad foul.
+760482,UZB @ COD,2026-06-27,21',yellow-card,Noah Sadiki,Congo DR,Noah Sadiki (Congo DR) is shown the yellow card for a bad foul.
+760482,UZB @ COD,2026-06-27,43',yellow-card,Abdukodir Khusanov,Uzbekistan,Abdukodir Khusanov (Uzbekistan) is shown the yellow card for a bad foul.
+760482,UZB @ COD,2026-06-27,45'+5',yellow-card,Nathanaël Mbuku,Congo DR,Nathanaël Mbuku (Congo DR) is shown the yellow card for a bad foul.
+760482,UZB @ COD,2026-06-27,48',yellow-card,Sherzod Nasrullaev,Uzbekistan,Sherzod Nasrullaev (Uzbekistan) is shown the yellow card for a bad foul.
+760482,UZB @ COD,2026-06-27,62',yellow-card,Samuel Moutoussamy,Congo DR,Samuel Moutoussamy (Congo DR) is shown the yellow card for a bad foul.
+760485,ENG @ PAN,2026-06-27,53',yellow-card,José Fajardo,Panama,José Fajardo (Panama) is shown the yellow card for a bad foul.
+760485,ENG @ PAN,2026-06-27,60',yellow-card,Jarell Quansah,England,Jarell Quansah (England) is shown the yellow card for a bad foul.
+760485,ENG @ PAN,2026-06-27,84',yellow-card,Andrés Andrade,Panama,Andrés Andrade (Panama) is shown the yellow card for a bad foul.
+760483,ARG @ JOR,2026-06-28,17',yellow-card,Mohannad Abu Taha,Jordan,Mohannad Abu Taha (Jordan) is shown the yellow card for a bad foul.
+760483,ARG @ JOR,2026-06-28,64',yellow-card,Yazan Al Arab,Jordan,Yazan Al Arab (Jordan) is shown the yellow card for a bad foul.
+760483,ARG @ JOR,2026-06-28,90'+4',yellow-card,Mohammad Abu Zraiq,Jordan,Mohammad Abu Zraiq (Jordan) is shown the yellow card for a bad foul.
+760484,AUT @ ALG,2026-06-28,11',yellow-card,Marko Arnautovic,Austria,Marko Arnautovic (Austria) is shown the yellow card for a bad foul.
+760486,CAN @ RSA,2026-06-28,54',yellow-card,Nathan Saliba,Canada,Nathan Saliba (Canada) is shown the yellow card for a bad foul.
+760486,CAN @ RSA,2026-06-28,67',yellow-card,Niko Sigur,Canada,Niko Sigur (Canada) is shown the yellow card for a bad foul.
+760487,JPN @ BRA,2026-06-29,12',yellow-card,Kaishu Sano,Japan,Kaishu Sano (Japan) is shown the yellow card for a bad foul.
+760487,JPN @ BRA,2026-06-29,14',yellow-card,Casemiro,Brazil,Casemiro (Brazil) is shown the yellow card for a bad foul.
+760487,JPN @ BRA,2026-06-29,45',yellow-card,Daichi Kamada,Japan,Daichi Kamada (Japan) is shown the yellow card for a bad foul.
+760487,JPN @ BRA,2026-06-29,48',yellow-card,Danilo,Brazil,Danilo (Brazil) is shown the yellow card for a bad foul.
+760487,JPN @ BRA,2026-06-29,84',yellow-card,Junnosuke Suzuki,Japan,Junnosuke Suzuki (Japan) is shown the yellow card for a bad foul.
+760489,PAR @ GER,2026-06-29,65',yellow-card,Andrés Cubas,Paraguay,Andrés Cubas (Paraguay) is shown the yellow card for a bad foul.
+760489,PAR @ GER,2026-06-29,106',yellow-card,Kai Havertz,Germany,Kai Havertz (Germany) is shown the yellow card for a bad foul.
+760489,PAR @ GER,2026-06-29,115',yellow-card,Jamal Musiala,Germany,Jamal Musiala (Germany) is shown the yellow card for a bad foul.
+760489,PAR @ GER,2026-06-29,117',yellow-card,Matías Galarza,Paraguay,Matías Galarza (Paraguay) is shown the yellow card for a bad foul.
+760488,MAR @ NED,2026-06-30,47',yellow-card,Issa Diop,Morocco,Issa Diop (Morocco) is shown the yellow card for a bad foul.
+760490,NOR @ CIV,2026-06-30,45'+1',yellow-card,Antonio Nusa,Norway,Antonio Nusa (Norway) is shown the yellow card for a bad foul.
+760491,ECU @ MEX,2026-07-01,45'+1',yellow-card,Alan Franco,Ecuador,Alan Franco (Ecuador) is shown the yellow card.
+760491,ECU @ MEX,2026-07-01,90'+3',yellow-card,Kendry Páez,Ecuador,Kendry Páez (Ecuador) is shown the yellow card for a bad foul.
+760491,ECU @ MEX,2026-07-01,90'+5',red-card,Piero Hincapié,Ecuador,Piero Hincapié (Ecuador) is shown the red card.
+760491,ECU @ MEX,2026-07-01,90'+9',yellow-card,Moisés Caicedo,Ecuador,Moisés Caicedo (Ecuador) is shown the yellow card for a bad foul.
+760493,SEN @ BEL,2026-07-01,64',yellow-card,Brandon Mechele,Belgium,Brandon Mechele (Belgium) is shown the yellow card for a bad foul.
+760493,SEN @ BEL,2026-07-01,67',yellow-card,Lamine Camara,Senegal,Lamine Camara (Senegal) is shown the yellow card for a bad foul.
+760495,COD @ ENG,2026-07-01,19',yellow-card,Jude Bellingham,England,Jude Bellingham (England) is shown the yellow card for a bad foul.
+760495,COD @ ENG,2026-07-01,28',yellow-card,Noah Sadiki,Congo DR,Noah Sadiki (Congo DR) is shown the yellow card for a bad foul.
+760494,BIH @ USA,2026-07-02,64',red-card,Folarin Balogun,USA,Folarin Balogun (USA) is shown the red card.
+760494,BIH @ USA,2026-07-02,80',yellow-card,Stjepan Radeljic,Bosnia and Herzegovina,Stjepan Radeljic (Bosnia and Herzegovina) is shown the yellow card for a bad foul.
+760496,CRO @ POR,2026-07-02,17',yellow-card,Rúben Dias,Portugal,Rúben Dias (Portugal) is shown the yellow card for a bad foul.
+760496,CRO @ POR,2026-07-02,59',yellow-card,Luka Modric,Croatia,Luka Modric (Croatia) is shown the yellow card for a bad foul.
+760496,CRO @ POR,2026-07-02,90'+8',yellow-card,Ivan Perisic,Croatia,Ivan Perisic (Croatia) is shown the yellow card.
+760497,AUT @ ESP,2026-07-02,83',yellow-card,Stefan Posch,Austria,Stefan Posch (Austria) is shown the yellow card for a bad foul.
+760498,ALG @ SUI,2026-07-03,36',yellow-card,Farès Chaïbi,Algeria,Farès Chaïbi (Algeria) is shown the yellow card for a bad foul.
+760498,ALG @ SUI,2026-07-03,72',yellow-card,Hicham Boudaoui,Algeria,Hicham Boudaoui (Algeria) is shown the yellow card for a bad foul.
+760499,EGY @ AUS,2026-07-03,105',yellow-card,Haissem Hassan,Egypt,Haissem Hassan (Egypt) is shown the yellow card for a bad foul.
+760499,EGY @ AUS,2026-07-03,120',yellow-card,Yasser Ibrahim,Egypt,Yasser Ibrahim (Egypt) is shown the yellow card for a bad foul.
+760500,CPV @ ARG,2026-07-03,68',yellow-card,Kevin Pina,Cabo Verde,Kevin Pina (Cabo Verde) is shown the yellow card for a bad foul.
+760500,CPV @ ARG,2026-07-03,115',yellow-card,Gonzalo Montiel,Argentina,Gonzalo Montiel (Argentina) is shown the yellow card for a bad foul.
+760501,GHA @ COL,2026-07-04,12',yellow-card,Jhon Arias,Colombia,Jhon Arias (Colombia) is shown the yellow card for a bad foul.
+760501,GHA @ COL,2026-07-04,49',yellow-card,Caleb Yirenkyi,Ghana,Caleb Yirenkyi (Ghana) is shown the yellow card for a bad foul.
+760501,GHA @ COL,2026-07-04,66',yellow-card,Abdul Fatawu,Ghana,Abdul Fatawu (Ghana) is shown the yellow card.
+760501,GHA @ COL,2026-07-04,76',yellow-card,Alidu Seidu,Ghana,Alidu Seidu (Ghana) is shown the yellow card for a bad foul.
+760501,GHA @ COL,2026-07-04,78',yellow-card,Richard Ríos,Colombia,Richard Ríos (Colombia) is shown the yellow card for a bad foul.
+760502,MAR @ CAN,2026-07-04,20',yellow-card,Redouane Halhal,Morocco,Redouane Halhal (Morocco) is shown the yellow card for a bad foul.
+760502,MAR @ CAN,2026-07-04,40',yellow-card,Achraf Hakimi,Morocco,Achraf Hakimi (Morocco) is shown the yellow card.
+760502,MAR @ CAN,2026-07-04,40',yellow-card,Richie Laryea,Canada,Richie Laryea (Canada) is shown the yellow card.
+760502,MAR @ CAN,2026-07-04,43',yellow-card,Jonathan David,Canada,Jonathan David (Canada) is shown the yellow card for a bad foul.
+760502,MAR @ CAN,2026-07-04,45',yellow-card,Azzedine Ounahi,Morocco,Azzedine Ounahi (Morocco) is shown the yellow card for a bad foul.
+760502,MAR @ CAN,2026-07-04,45'+6',yellow-card,Bilal El Khannouss,Morocco,Bilal El Khannouss (Morocco) is shown the yellow card for a bad foul.
+760502,MAR @ CAN,2026-07-04,49',yellow-card,Luc De Fougerolles,Canada,Luc De Fougerolles (Canada) is shown the yellow card for a bad foul.
+760502,MAR @ CAN,2026-07-04,67',yellow-card,Cyle Larin,Canada,Cyle Larin (Canada) is shown the yellow card for a bad foul.
+760503,FRA @ PAR,2026-07-04,19',yellow-card,Bradley Barcola,France,Bradley Barcola (France) is shown the yellow card for a bad foul.
+760503,FRA @ PAR,2026-07-04,81',yellow-card,Manu Koné,France,Manu Koné (France) is shown the yellow card for a bad foul.
+760503,FRA @ PAR,2026-07-04,90'+7',yellow-card,Michael Olise,France,Michael Olise (France) is shown the yellow card.
+760504,NOR @ BRA,2026-07-05,90'+6',yellow-card,Neymar,Brazil,Neymar (Brazil) is shown the yellow card for a bad foul.
+760505,ENG @ MEX,2026-07-06,1',yellow-card,Declan Rice,England,Declan Rice (England) is shown the yellow card for a bad foul.
+760505,ENG @ MEX,2026-07-06,54',red-card,Jarell Quansah,England,Jarell Quansah (England) is shown the red card.
+760505,ENG @ MEX,2026-07-06,68',yellow-card,Marc Guéhi,England,Marc Guéhi (England) is shown the yellow card.
+760505,ENG @ MEX,2026-07-06,71',yellow-card,Jorge Sánchez,Mexico,Jorge Sánchez (Mexico) is shown the yellow card.
+760505,ENG @ MEX,2026-07-06,72',yellow-card,Nico O'Reilly,England,Nico O'Reilly (England) is shown the yellow card.
+760505,ENG @ MEX,2026-07-06,90'+8',yellow-card,Johan Vásquez,Mexico,Johan Vásquez (Mexico) is shown the yellow card.
+760505,ENG @ MEX,2026-07-06,90'+8',yellow-card,Jordan Henderson,England,Jordan Henderson (England) is shown the yellow card.
+760506,ESP @ POR,2026-07-06,89',yellow-card,Bernardo Silva,Portugal,Bernardo Silva (Portugal) is shown the yellow card for a bad foul.
+760506,ESP @ POR,2026-07-06,90'+4',yellow-card,Renato Veiga,Portugal,Renato Veiga (Portugal) is shown the yellow card for a bad foul.
+760506,ESP @ POR,2026-07-06,90'+8',yellow-card,Ferran Torres,Spain,Ferran Torres (Spain) is shown the yellow card for a bad foul.
+760507,BEL @ USA,2026-07-07,35',yellow-card,Weston McKennie,USA,Weston McKennie (USA) is shown the yellow card for a bad foul.
+760507,BEL @ USA,2026-07-07,69',yellow-card,Malik Tillman,USA,Malik Tillman (USA) is shown the yellow card for a bad foul.
+760508,COL @ SUI,2026-07-07,51',yellow-card,Granit Xhaka,Switzerland,Granit Xhaka (Switzerland) is shown the yellow card for a bad foul.
+760508,COL @ SUI,2026-07-07,59',yellow-card,Denis Zakaria,Switzerland,Denis Zakaria (Switzerland) is shown the yellow card for a bad foul.
+760508,COL @ SUI,2026-07-07,60',yellow-card,Luis Suárez,Colombia,Luis Suárez (Colombia) is shown the yellow card for a bad foul.
+760508,COL @ SUI,2026-07-07,95',yellow-card,Davinson Sánchez,Colombia,Davinson Sánchez (Colombia) is shown the yellow card for a bad foul.
+760508,COL @ SUI,2026-07-07,105',yellow-card,Miro Muheim,Switzerland,Miro Muheim (Switzerland) is shown the yellow card for a bad foul.
+760509,EGY @ ARG,2026-07-07,90'+3',yellow-card,Mostafa Shobeir,Egypt,Mostafa Shobeir (Egypt) is shown the yellow card.
+760509,EGY @ ARG,2026-07-07,90'+4',yellow-card,Hamdi Fathy,Egypt,Hamdi Fathy (Egypt) is shown the yellow card.
+760509,EGY @ ARG,2026-07-07,90'+8',yellow-card,Marwan Attia,Egypt,Marwan Attia (Egypt) is shown the yellow card for a bad foul.
+760509,EGY @ ARG,2026-07-07,90'+12',yellow-card,Haissem Hassan,Egypt,Haissem Hassan (Egypt) is shown the yellow card.
+760510,MAR @ FRA,2026-07-09,63',yellow-card,Issa Diop,Morocco,Issa Diop (Morocco) is shown the yellow card for a bad foul.
+760511,BEL @ ESP,2026-07-10,43',yellow-card,Pau Cubarsí,Spain,Pau Cubarsí (Spain) is shown the yellow card for a bad foul.
+760511,BEL @ ESP,2026-07-10,85',yellow-card,Kevin De Bruyne,Belgium,Kevin De Bruyne (Belgium) is shown the yellow card for a bad foul.
+760511,BEL @ ESP,2026-07-10,90'+3',yellow-card,Aymeric Laporte,Spain,Aymeric Laporte (Spain) is shown the yellow card for a bad foul.
+760511,BEL @ ESP,2026-07-10,90'+5',yellow-card,Axel Witsel,Belgium,Axel Witsel (Belgium) is shown the yellow card for a bad foul.
+760512,ENG @ NOR,2026-07-11,117',yellow-card,Kristoffer Ajer,Norway,Kristoffer Ajer (Norway) is shown the yellow card.
+760513,SUI @ ARG,2026-07-12,44',yellow-card,Breel Embolo,Switzerland,Breel Embolo (Switzerland) is shown the yellow card for a bad foul.
+760513,SUI @ ARG,2026-07-12,72',red-card,Breel Embolo,Switzerland,Second yellow card to Breel Embolo (Switzerland).
+760513,SUI @ ARG,2026-07-12,97',yellow-card,Thiago Almada,Argentina,Thiago Almada (Argentina) is shown the yellow card for a bad foul.
+760513,SUI @ ARG,2026-07-12,98',yellow-card,Lautaro Martínez,Argentina,Lautaro Martínez (Argentina) is shown the yellow card for a bad foul.
+760513,SUI @ ARG,2026-07-12,114',yellow-card,José Manuel López,Argentina,José Manuel López (Argentina) is shown the yellow card.
+760514,ESP @ FRA,2026-07-14,9',yellow-card,Adrien Rabiot,France,Adrien Rabiot (France) is shown the yellow card for a bad foul.
+760514,ESP @ FRA,2026-07-14,31',yellow-card,Marc Cucurella,Spain,Marc Cucurella (Spain) is shown the yellow card for a bad foul.
+760514,ESP @ FRA,2026-07-14,86',yellow-card,Kylian Mbappé,France,Kylian Mbappé (France) is shown the yellow card for a bad foul.
+760515,ARG @ ENG,2026-07-15,37',yellow-card,Elliot Anderson,England,Elliot Anderson (England) is shown the yellow card for a bad foul.
+760515,ARG @ ENG,2026-07-15,42',yellow-card,Lisandro Martínez,Argentina,Lisandro Martínez (Argentina) is shown the yellow card for a bad foul.
+760515,ARG @ ENG,2026-07-15,51',yellow-card,Cristian Romero,Argentina,Cristian Romero (Argentina) is shown the yellow card for a bad foul.
+760515,ARG @ ENG,2026-07-15,90'+4',yellow-card,Rodrigo De Paul,Argentina,Rodrigo De Paul (Argentina) is shown the yellow card.
+760517,ARG @ ESP,2026-07-19,41',yellow-card,Lisandro Martínez,Argentina,Lisandro Martínez (Argentina) is shown the yellow card for a bad foul.
+760517,ARG @ ESP,2026-07-19,52',yellow-card,Leandro Paredes,Argentina,Leandro Paredes (Argentina) is shown the yellow card.
+760517,ARG @ ESP,2026-07-19,82',yellow-card,Enzo Fernández,Argentina,Enzo Fernández (Argentina) is shown the yellow card.
+760517,ARG @ ESP,2026-07-19,90'+2',yellow-card,Cristian Romero,Argentina,Cristian Romero (Argentina) is shown the yellow card.
+760517,ARG @ ESP,2026-07-19,90'+3',red-card,Enzo Fernández,Argentina,Second yellow card to Enzo Fernández (Argentina) for a bad foul.
+760517,ARG @ ESP,2026-07-19,111',yellow-card,Alexis Mac Allister,Argentina,Alexis Mac Allister (Argentina) is shown the yellow card for a bad foul.

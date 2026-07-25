@@ -1,0 +1,105 @@
+event_id,date,home,away,label,referee,stage,venue,attendance
+760415,2026-06-11,Mexico,South Africa,RSA @ MEX,Wilton Pereira Sampaio,Group Stage,Estadio Banorte,80824
+760414,2026-06-12,South Korea,Czechia,CZE @ KOR,Amin Omar,Group Stage,Estadio Akron,44985
+760416,2026-06-12,Canada,Bosnia-Herzegovina,BIH @ CAN,Facundo Tello,Group Stage,BMO Field,43002
+760417,2026-06-13,United States,Paraguay,PAR @ USA,Danny Makkelie,Group Stage,SoFi Stadium,70492
+760419,2026-06-13,Brazil,Morocco,MAR @ BRA,Slavko Vincici,Group Stage,MetLife Stadium,80663
+760420,2026-06-13,Qatar,Switzerland,SUI @ QAT,"Martínez, Héctor",Group Stage,Levi's Stadium,67966
+760418,2026-06-14,Haiti,Scotland,SCO @ HAI,Mustapha Ghorbal,Group Stage,Gillette Stadium,64146
+760421,2026-06-14,Australia,Türkiye,TUR @ AUS,Jesús Valenzuela,Group Stage,BC Place,52497
+760422,2026-06-14,Germany,Curaçao,CUW @ GER,Jalal Jayed,Group Stage,NRG Stadium,68021
+760423,2026-06-14,Ivory Coast,Ecuador,ECU @ CIV,Francois Letexier,Group Stage,Lincoln Financial Field,68274
+760425,2026-06-14,Netherlands,Japan,JPN @ NED,Ismail Elfath,Group Stage,AT&T Stadium,69285
+760424,2026-06-15,Sweden,Tunisia,TUN @ SWE,Yael Falcón Pérez,Group Stage,Estadio BBVA,50987
+760426,2026-06-15,Belgium,Egypt,EGY @ BEL,Ramon Abatti Abel,Group Stage,Lumen Field,66775
+760428,2026-06-15,Spain,Cape Verde,CPV @ ESP,Adham Mohammad,Group Stage,Mercedes-Benz Stadium,67640
+760429,2026-06-15,Saudi Arabia,Uruguay,URU @ KSA,Maurizio Mariani,Group Stage,Hard Rock Stadium,62764
+760427,2026-06-16,Iran,New Zealand,NZL @ IRN,César Arturo Ramos Palazuelos,Group Stage,SoFi Stadium,70108
+760430,2026-06-16,Iraq,Norway,NOR @ IRQ,Pierre Atcho,Group Stage,Gillette Stadium,63106
+760432,2026-06-16,France,Senegal,SEN @ FRA,Alireza Faghani,Group Stage,MetLife Stadium,80545
+760431,2026-06-17,Austria,Jordan,JOR @ AUT,Beida Damane,Group Stage,Levi's Stadium,68527
+760433,2026-06-17,Argentina,Algeria,ALG @ ARG,Szymon Marciniak,Group Stage,GEHA Field at Arrowhead Stadium,69045
+760434,2026-06-17,Ghana,Panama,PAN @ GHA,Glenn Nyberg,Group Stage,BMO Field,42942
+760435,2026-06-17,Portugal,Congo DR,COD @ POR,Abdulrahman Al-Jassim,Group Stage,NRG Stadium,68777
+760437,2026-06-17,England,Croatia,CRO @ ENG,Clément Turpin,Group Stage,AT&T Stadium,70389
+760436,2026-06-18,Uzbekistan,Colombia,COL @ UZB,Anthony Taylor,Group Stage,Estadio Banorte,80824
+760438,2026-06-18,Czechia,South Africa,RSA @ CZE,Tori Penso,Group Stage,Mercedes-Benz Stadium,67442
+760439,2026-06-18,Switzerland,Bosnia-Herzegovina,BIH @ SUI,João Pinheiro,Group Stage,SoFi Stadium,70026
+760440,2026-06-18,Canada,Qatar,QAT @ CAN,Cristián Garay,Group Stage,BC Place,52497
+760441,2026-06-19,Mexico,South Korea,KOR @ MEX,Gustavo Tejera,Group Stage,Estadio Akron,45522
+760442,2026-06-19,United States,Australia,AUS @ USA,Felix Zwayer,Group Stage,Lumen Field,66925
+760445,2026-06-19,Scotland,Morocco,MAR @ SCO,Ilgiz Tantashev,Group Stage,Gillette Stadium,64146
+760443,2026-06-20,Türkiye,Paraguay,PAR @ TUR,Iván Arcides Barton Cisneros,Group Stage,Levi's Stadium,68827
+760444,2026-06-20,Brazil,Haiti,HAI @ BRA,Alejandro José Hernández Hernández,Group Stage,Lincoln Financial Field,68324
+760447,2026-06-20,Netherlands,Sweden,SWE @ NED,Michael Oliver,Group Stage,NRG Stadium,68777
+760448,2026-06-20,Germany,Ivory Coast,CIV @ GER,Juan Gabriel Benítez,Group Stage,BMO Field,43036
+760446,2026-06-21,Ecuador,Curaçao,CUW @ ECU,Ma Ning,Group Stage,GEHA Field at Arrowhead Stadium,68598
+760449,2026-06-21,Tunisia,Japan,JPN @ TUN,Istvan Kovacs,Group Stage,Estadio BBVA,51243
+760450,2026-06-21,Uruguay,Cape Verde,CPV @ URU,Espen Eskas,Group Stage,Hard Rock Stadium,64003
+760451,2026-06-21,Belgium,Iran,IRN @ BEL,Dario Herrera,Group Stage,SoFi Stadium,70317
+760453,2026-06-21,Spain,Saudi Arabia,KSA @ ESP,Raphael Claus,Group Stage,Mercedes-Benz Stadium,68239
+760452,2026-06-22,New Zealand,Egypt,EGY @ NZL,Omar Al Ali,Group Stage,BC Place,52497
+760456,2026-06-22,Argentina,Austria,AUT @ ARG,Amin Omar,Group Stage,AT&T Stadium,70649
+760457,2026-06-22,France,Iraq,IRQ @ FRA,Drew Fischer,Group Stage,Lincoln Financial Field,68324
+760454,2026-06-23,Norway,Senegal,SEN @ NOR,Wilton Pereira Sampaio,Group Stage,MetLife Stadium,80663
+760455,2026-06-23,Jordan,Algeria,ALG @ JOR,Slavko Vincici,Group Stage,Levi's Stadium,68371
+760458,2026-06-23,England,Ghana,GHA @ ENG,"Martínez, Héctor",Group Stage,Gillette Stadium,63983
+760460,2026-06-23,Panama,Croatia,CRO @ PAN,Pierre Atcho,Group Stage,BMO Field,43036
+760461,2026-06-23,Portugal,Uzbekistan,UZB @ POR,Jalal Jayed,Group Stage,NRG Stadium,68777
+760459,2026-06-24,Colombia,Congo DR,COD @ COL,Maurizio Mariani,Group Stage,Estadio Akron,45358
+760462,2026-06-24,Bosnia-Herzegovina,Qatar,QAT @ BIH,Jesús Valenzuela,Group Stage,Lumen Field,66925
+760463,2026-06-24,Switzerland,Canada,CAN @ SUI,Ramon Abatti Abel,Group Stage,BC Place,52497
+760464,2026-06-24,Morocco,Haiti,HAI @ MAR,Danny Makkelie,Group Stage,Mercedes-Benz Stadium,68239
+760465,2026-06-24,Scotland,Brazil,BRA @ SCO,César Arturo Ramos Palazuelos,Group Stage,Hard Rock Stadium,64478
+760466,2026-06-25,South Africa,South Korea,KOR @ RSA,Facundo Tello,Group Stage,Estadio BBVA,51243
+760467,2026-06-25,Czechia,Mexico,MEX @ CZE,Yael Falcón Pérez,Group Stage,Estadio Banorte,80824
+760468,2026-06-25,Ecuador,Germany,GER @ ECU,Tori Penso,Group Stage,MetLife Stadium,80663
+760471,2026-06-25,Japan,Sweden,SWE @ JPN,Iván Arcides Barton Cisneros,Group Stage,AT&T Stadium,70137
+760472,2026-06-25,Tunisia,Netherlands,NED @ TUN,Katia Itzel García,Group Stage,GEHA Field at Arrowhead Stadium,68391
+760473,2026-06-25,Curaçao,Ivory Coast,CIV @ CUW,Glenn Nyberg,Group Stage,Lincoln Financial Field,68324
+760469,2026-06-26,Paraguay,Australia,AUS @ PAR,Clément Turpin,Group Stage,Levi's Stadium,68827
+760470,2026-06-26,Türkiye,United States,USA @ TUR,Mustapha Ghorbal,Group Stage,SoFi Stadium,70492
+760474,2026-06-26,Senegal,Iraq,IRQ @ SEN,Anthony Taylor,Group Stage,BMO Field,43036
+760475,2026-06-26,Norway,France,FRA @ NOR,Michael Oliver,Group Stage,Gillette Stadium,64146
+760476,2026-06-27,Egypt,Iran,IRN @ EGY,Szymon Marciniak,Group Stage,Lumen Field,66925
+760477,2026-06-27,New Zealand,Belgium,BEL @ NZL,Adham Mohammad,Group Stage,BC Place,52497
+760478,2026-06-27,Cape Verde,Saudi Arabia,KSA @ CPV,Francois Letexier,Group Stage,NRG Stadium,68278
+760479,2026-06-27,Uruguay,Spain,ESP @ URU,Ismail Elfath,Group Stage,Estadio Akron,45065
+760480,2026-06-27,Croatia,Ghana,GHA @ CRO,Drew Fischer,Group Stage,Lincoln Financial Field,68324
+760481,2026-06-27,Colombia,Portugal,POR @ COL,Alireza Faghani,Group Stage,Hard Rock Stadium,64478
+760482,2026-06-27,Congo DR,Uzbekistan,UZB @ COD,Felix Zwayer,Group Stage,Mercedes-Benz Stadium,68239
+760485,2026-06-27,Panama,England,ENG @ PAN,Abdulrahman Al-Jassim,Group Stage,MetLife Stadium,80663
+760483,2026-06-28,Jordan,Argentina,ARG @ JOR,Istvan Kovacs,Group Stage,AT&T Stadium,70649
+760484,2026-06-28,Algeria,Austria,AUT @ ALG,Ilgiz Tantashev,Group Stage,GEHA Field at Arrowhead Stadium,69045
+760486,2026-06-28,South Africa,Canada,CAN @ RSA,João Pinheiro,Round of 32,SoFi Stadium,69237
+760487,2026-06-29,Brazil,Japan,JPN @ BRA,Maurizio Mariani,Round of 32,NRG Stadium,68777
+760489,2026-06-29,Germany,Paraguay,PAR @ GER,Jalal Jayed,Round of 32,Gillette Stadium,63945
+760488,2026-06-30,Netherlands,Morocco,MAR @ NED,Wilton Pereira Sampaio,Round of 32,Estadio BBVA,51243
+760490,2026-06-30,Ivory Coast,Norway,NOR @ CIV,Jesús Valenzuela,Round of 32,AT&T Stadium,69665
+760492,2026-06-30,France,Sweden,SWE @ FRA,Danny Makkelie,Round of 32,MetLife Stadium,80663
+760491,2026-07-01,Mexico,Ecuador,ECU @ MEX,Slavko Vincici,Round of 32,Estadio Banorte,80824
+760493,2026-07-01,Belgium,Senegal,SEN @ BEL,"Martínez, Héctor",Round of 32,Lumen Field,66925
+760495,2026-07-01,England,Congo DR,COD @ ENG,Adham Mohammad,Round of 32,Mercedes-Benz Stadium,68239
+760494,2026-07-02,United States,Bosnia-Herzegovina,BIH @ USA,Raphael Claus,Round of 32,Levi's Stadium,68827
+760496,2026-07-02,Portugal,Croatia,CRO @ POR,Espen Eskas,Round of 32,BMO Field,43036
+760497,2026-07-02,Spain,Austria,AUT @ ESP,Glenn Nyberg,Round of 32,SoFi Stadium,70492
+760498,2026-07-03,Switzerland,Algeria,ALG @ SUI,Yael Falcón Pérez,Round of 32,BC Place,52497
+760499,2026-07-03,Australia,Egypt,EGY @ AUS,Gustavo Tejera,Round of 32,AT&T Stadium,70244
+760500,2026-07-03,Argentina,Cape Verde,CPV @ ARG,Drew Fischer,Round of 32,Hard Rock Stadium,64478
+760501,2026-07-04,Colombia,Ghana,GHA @ COL,Clément Turpin,Round of 32,GEHA Field at Arrowhead Stadium,69045
+760502,2026-07-04,Canada,Morocco,MAR @ CAN,Michael Oliver,Round of 16,NRG Stadium,68777
+760503,2026-07-04,Paraguay,France,FRA @ PAR,Ilgiz Tantashev,Round of 16,Lincoln Financial Field,68324
+760504,2026-07-05,Brazil,Norway,NOR @ BRA,Ismail Elfath,Round of 16,MetLife Stadium,80663
+760505,2026-07-06,Mexico,England,ENG @ MEX,Alireza Faghani,Round of 16,Estadio Banorte,80824
+760506,2026-07-06,Portugal,Spain,ESP @ POR,Anthony Taylor,Round of 16,AT&T Stadium,70649
+760507,2026-07-07,United States,Belgium,BEL @ USA,Adham Mohammad,Round of 16,Lumen Field,66925
+760508,2026-07-07,Switzerland,Colombia,COL @ SUI,Iván Arcides Barton Cisneros,Round of 16,BC Place,52497
+760509,2026-07-07,Argentina,Egypt,EGY @ ARG,Francois Letexier,Round of 16,Mercedes-Benz Stadium,68239
+760510,2026-07-09,France,Morocco,MAR @ FRA,Facundo Tello,Quarterfinals,Gillette Stadium,63811
+760511,2026-07-10,Spain,Belgium,BEL @ ESP,Michael Oliver,Quarterfinals,SoFi Stadium,70492
+760512,2026-07-11,Norway,England,ENG @ NOR,Clément Turpin,Quarterfinals,Hard Rock Stadium,64478
+760513,2026-07-12,Argentina,Switzerland,SUI @ ARG,João Pinheiro,Quarterfinals,GEHA Field at Arrowhead Stadium,69045
+760514,2026-07-14,France,Spain,ESP @ FRA,Iván Arcides Barton Cisneros,Semifinals,AT&T Stadium,70176
+760515,2026-07-15,England,Argentina,ARG @ ENG,Ismail Elfath,Semifinals,Mercedes-Benz Stadium,68239
+760516,2026-07-18,France,England,ENG @ FRA,Jesús Valenzuela,3rd-Place Match,Hard Rock Stadium,64478
+760517,2026-07-19,Spain,Argentina,ARG @ ESP,Slavko Vincici,Final,MetLife Stadium,80663

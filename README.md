@@ -20,9 +20,10 @@ residue of that style — without treating official free-kick counts as ground t
 
 ```bash
 cd ~/repos/other/cancherism
-python3 scripts/01_fetch_opta_path.py   # ESPN commentary → data/
-python3 scripts/03_opta_match_tables.py
-python3 scripts/04_agreement_stats.py
+uv run cancherism          # list pipeline steps
+uv run cancherism 01       # ESPN commentary, ARG path → data/
+uv run cancherism 10       # full 104-match tournament panel + referees
+uv run cancherism 11       # referee-adjusted discipline → output/
 ```
 
 See `STATUS.md` for stage and next action. Methods: `coding/CODEBOOK.md`,

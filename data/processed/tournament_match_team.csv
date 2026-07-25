@@ -1,0 +1,209 @@
+event_id,date,stage,referee,team,opponent,is_home,fouls,yc,rc,poss,tackles
+760415,2026-06-11,Group Stage,Wilton Pereira Sampaio,Mexico,South Africa,1,12.0,1.0,1.0,60.5,12.0
+760415,2026-06-11,Group Stage,Wilton Pereira Sampaio,South Africa,Mexico,0,11.0,2.0,2.0,39.5,14.0
+760414,2026-06-12,Group Stage,Amin Omar,South Korea,Czechia,1,9.0,1.0,0.0,61.5,7.0
+760414,2026-06-12,Group Stage,Amin Omar,Czechia,South Korea,0,16.0,0.0,0.0,38.5,9.0
+760416,2026-06-12,Group Stage,Facundo Tello,Canada,Bosnia-Herzegovina,1,10.0,2.0,0.0,61.1,23.0
+760416,2026-06-12,Group Stage,Facundo Tello,Bosnia-Herzegovina,Canada,0,20.0,3.0,0.0,38.9,20.0
+760417,2026-06-13,Group Stage,Danny Makkelie,United States,Paraguay,1,13.0,1.0,0.0,65.3,9.0
+760417,2026-06-13,Group Stage,Danny Makkelie,Paraguay,United States,0,17.0,5.0,0.0,34.7,21.0
+760419,2026-06-13,Group Stage,Slavko Vincici,Brazil,Morocco,1,16.0,2.0,0.0,51.4,23.0
+760419,2026-06-13,Group Stage,Slavko Vincici,Morocco,Brazil,0,14.0,0.0,0.0,48.6,26.0
+760420,2026-06-13,Group Stage,"Martínez, Héctor",Qatar,Switzerland,1,12.0,2.0,0.0,32.0,14.0
+760420,2026-06-13,Group Stage,"Martínez, Héctor",Switzerland,Qatar,0,11.0,1.0,0.0,68.0,8.0
+760418,2026-06-14,Group Stage,Mustapha Ghorbal,Haiti,Scotland,1,23.0,1.0,0.0,53.7,12.0
+760418,2026-06-14,Group Stage,Mustapha Ghorbal,Scotland,Haiti,0,21.0,3.0,0.0,46.3,12.0
+760421,2026-06-14,Group Stage,Jesús Valenzuela,Australia,Türkiye,1,12.0,0.0,0.0,28.4,15.0
+760421,2026-06-14,Group Stage,Jesús Valenzuela,Türkiye,Australia,0,4.0,1.0,0.0,71.6,12.0
+760422,2026-06-14,Group Stage,Jalal Jayed,Germany,Curaçao,1,18.0,0.0,0.0,64.6,19.0
+760422,2026-06-14,Group Stage,Jalal Jayed,Curaçao,Germany,0,11.0,0.0,0.0,35.4,16.0
+760423,2026-06-14,Group Stage,Francois Letexier,Ivory Coast,Ecuador,1,10.0,3.0,0.0,48.4,14.0
+760423,2026-06-14,Group Stage,Francois Letexier,Ecuador,Ivory Coast,0,13.0,1.0,0.0,51.6,21.0
+760425,2026-06-14,Group Stage,Ismail Elfath,Netherlands,Japan,1,7.0,3.0,0.0,59.8,11.0
+760425,2026-06-14,Group Stage,Ismail Elfath,Japan,Netherlands,0,7.0,0.0,0.0,40.2,11.0
+760424,2026-06-15,Group Stage,Yael Falcón Pérez,Sweden,Tunisia,1,10.0,0.0,0.0,48.7,14.0
+760424,2026-06-15,Group Stage,Yael Falcón Pérez,Tunisia,Sweden,0,8.0,1.0,0.0,51.3,21.0
+760426,2026-06-15,Group Stage,Ramon Abatti Abel,Belgium,Egypt,1,15.0,2.0,0.0,53.6,17.0
+760426,2026-06-15,Group Stage,Ramon Abatti Abel,Egypt,Belgium,0,15.0,2.0,0.0,46.4,28.0
+760428,2026-06-15,Group Stage,Adham Mohammad,Spain,Cape Verde,1,10.0,1.0,0.0,74.3,13.0
+760428,2026-06-15,Group Stage,Adham Mohammad,Cape Verde,Spain,0,1.0,1.0,0.0,25.7,18.0
+760429,2026-06-15,Group Stage,Maurizio Mariani,Saudi Arabia,Uruguay,1,11.0,1.0,0.0,33.2,11.0
+760429,2026-06-15,Group Stage,Maurizio Mariani,Uruguay,Saudi Arabia,0,6.0,0.0,0.0,66.8,3.0
+760427,2026-06-16,Group Stage,César Arturo Ramos Palazuelos,Iran,New Zealand,1,10.0,1.0,0.0,48.5,17.0
+760427,2026-06-16,Group Stage,César Arturo Ramos Palazuelos,New Zealand,Iran,0,8.0,0.0,0.0,51.5,13.0
+760430,2026-06-16,Group Stage,Pierre Atcho,Iraq,Norway,1,12.0,1.0,0.0,38.7,19.0
+760430,2026-06-16,Group Stage,Pierre Atcho,Norway,Iraq,0,13.0,0.0,0.0,61.3,15.0
+760432,2026-06-16,Group Stage,Alireza Faghani,France,Senegal,1,5.0,0.0,0.0,53.4,19.0
+760432,2026-06-16,Group Stage,Alireza Faghani,Senegal,France,0,9.0,0.0,0.0,46.6,14.0
+760431,2026-06-17,Group Stage,Beida Damane,Austria,Jordan,1,12.0,1.0,0.0,63.2,17.0
+760431,2026-06-17,Group Stage,Beida Damane,Jordan,Austria,0,7.0,0.0,0.0,36.8,15.0
+760433,2026-06-17,Group Stage,Szymon Marciniak,Argentina,Algeria,1,13.0,0.0,0.0,47.8,27.0
+760433,2026-06-17,Group Stage,Szymon Marciniak,Algeria,Argentina,0,8.0,0.0,0.0,52.2,17.0
+760434,2026-06-17,Group Stage,Glenn Nyberg,Ghana,Panama,1,9.0,1.0,0.0,38.0,16.0
+760434,2026-06-17,Group Stage,Glenn Nyberg,Panama,Ghana,0,11.0,2.0,0.0,62.0,29.0
+760435,2026-06-17,Group Stage,Abdulrahman Al-Jassim,Portugal,Congo DR,1,9.0,3.0,0.0,75.4,12.0
+760435,2026-06-17,Group Stage,Abdulrahman Al-Jassim,Congo DR,Portugal,0,10.0,1.0,0.0,24.6,17.0
+760437,2026-06-17,Group Stage,Clément Turpin,England,Croatia,1,10.0,0.0,0.0,51.7,9.0
+760437,2026-06-17,Group Stage,Clément Turpin,Croatia,England,0,12.0,0.0,0.0,48.3,11.0
+760436,2026-06-18,Group Stage,Anthony Taylor,Uzbekistan,Colombia,1,14.0,1.0,0.0,38.6,10.0
+760436,2026-06-18,Group Stage,Anthony Taylor,Colombia,Uzbekistan,0,11.0,1.0,0.0,61.4,10.0
+760438,2026-06-18,Group Stage,Tori Penso,Czechia,South Africa,1,12.0,1.0,0.0,38.3,12.0
+760438,2026-06-18,Group Stage,Tori Penso,South Africa,Czechia,0,10.0,2.0,0.0,61.7,20.0
+760439,2026-06-18,Group Stage,João Pinheiro,Switzerland,Bosnia-Herzegovina,1,7.0,1.0,0.0,62.3,19.0
+760439,2026-06-18,Group Stage,João Pinheiro,Bosnia-Herzegovina,Switzerland,0,18.0,2.0,1.0,37.7,13.0
+760440,2026-06-18,Group Stage,Cristián Garay,Canada,Qatar,1,9.0,1.0,0.0,79.0,9.0
+760440,2026-06-18,Group Stage,Cristián Garay,Qatar,Canada,0,10.0,1.0,2.0,21.0,16.0
+760441,2026-06-19,Group Stage,Gustavo Tejera,Mexico,South Korea,1,9.0,0.0,0.0,42.4,14.0
+760441,2026-06-19,Group Stage,Gustavo Tejera,South Korea,Mexico,0,7.0,2.0,0.0,57.6,17.0
+760442,2026-06-19,Group Stage,Felix Zwayer,United States,Australia,1,12.0,3.0,0.0,61.9,20.0
+760442,2026-06-19,Group Stage,Felix Zwayer,Australia,United States,0,16.0,4.0,0.0,38.1,13.0
+760445,2026-06-19,Group Stage,Ilgiz Tantashev,Scotland,Morocco,1,11.0,1.0,0.0,41.1,20.0
+760445,2026-06-19,Group Stage,Ilgiz Tantashev,Morocco,Scotland,0,8.0,1.0,0.0,58.9,10.0
+760443,2026-06-20,Group Stage,Iván Arcides Barton Cisneros,Türkiye,Paraguay,1,14.0,1.0,0.0,78.5,17.0
+760443,2026-06-20,Group Stage,Iván Arcides Barton Cisneros,Paraguay,Türkiye,0,15.0,1.0,1.0,21.5,25.0
+760444,2026-06-20,Group Stage,Alejandro José Hernández Hernández,Brazil,Haiti,1,13.0,1.0,0.0,56.7,21.0
+760444,2026-06-20,Group Stage,Alejandro José Hernández Hernández,Haiti,Brazil,0,14.0,3.0,0.0,43.3,16.0
+760447,2026-06-20,Group Stage,Michael Oliver,Netherlands,Sweden,1,9.0,0.0,0.0,50.9,15.0
+760447,2026-06-20,Group Stage,Michael Oliver,Sweden,Netherlands,0,12.0,3.0,0.0,49.1,18.0
+760448,2026-06-20,Group Stage,Juan Gabriel Benítez,Germany,Ivory Coast,1,5.0,0.0,0.0,59.5,26.0
+760448,2026-06-20,Group Stage,Juan Gabriel Benítez,Ivory Coast,Germany,0,7.0,0.0,0.0,40.5,20.0
+760446,2026-06-21,Group Stage,Ma Ning,Ecuador,Curaçao,1,7.0,1.0,0.0,74.6,19.0
+760446,2026-06-21,Group Stage,Ma Ning,Curaçao,Ecuador,0,10.0,5.0,0.0,25.4,17.0
+760449,2026-06-21,Group Stage,Istvan Kovacs,Tunisia,Japan,1,8.0,0.0,0.0,37.9,18.0
+760449,2026-06-21,Group Stage,Istvan Kovacs,Japan,Tunisia,0,15.0,0.0,0.0,62.1,18.0
+760450,2026-06-21,Group Stage,Espen Eskas,Uruguay,Cape Verde,1,11.0,2.0,0.0,65.2,16.0
+760450,2026-06-21,Group Stage,Espen Eskas,Cape Verde,Uruguay,0,4.0,2.0,0.0,34.8,16.0
+760451,2026-06-21,Group Stage,Dario Herrera,Belgium,Iran,1,7.0,1.0,1.0,70.1,12.0
+760451,2026-06-21,Group Stage,Dario Herrera,Iran,Belgium,0,9.0,1.0,0.0,29.9,19.0
+760453,2026-06-21,Group Stage,Raphael Claus,Spain,Saudi Arabia,1,10.0,0.0,0.0,67.1,10.0
+760453,2026-06-21,Group Stage,Raphael Claus,Saudi Arabia,Spain,0,2.0,2.0,0.0,32.9,15.0
+760452,2026-06-22,Group Stage,Omar Al Ali,New Zealand,Egypt,1,14.0,2.0,0.0,44.4,12.0
+760452,2026-06-22,Group Stage,Omar Al Ali,Egypt,New Zealand,0,8.0,1.0,0.0,55.6,16.0
+760456,2026-06-22,Group Stage,Amin Omar,Argentina,Austria,1,13.0,2.0,0.0,53.6,21.0
+760456,2026-06-22,Group Stage,Amin Omar,Austria,Argentina,0,13.0,2.0,0.0,46.4,12.0
+760457,2026-06-22,Group Stage,Drew Fischer,France,Iraq,1,8.0,0.0,0.0,55.6,14.0
+760457,2026-06-22,Group Stage,Drew Fischer,Iraq,France,0,4.0,1.0,0.0,44.4,16.0
+760454,2026-06-23,Group Stage,Wilton Pereira Sampaio,Norway,Senegal,1,13.0,0.0,0.0,41.7,10.0
+760454,2026-06-23,Group Stage,Wilton Pereira Sampaio,Senegal,Norway,0,5.0,0.0,0.0,58.3,16.0
+760455,2026-06-23,Group Stage,Slavko Vincici,Jordan,Algeria,1,11.0,1.0,0.0,27.9,30.0
+760455,2026-06-23,Group Stage,Slavko Vincici,Algeria,Jordan,0,6.0,1.0,0.0,72.1,25.0
+760458,2026-06-23,Group Stage,"Martínez, Héctor",England,Ghana,1,14.0,1.0,0.0,78.9,14.0
+760458,2026-06-23,Group Stage,"Martínez, Héctor",Ghana,England,0,24.0,1.0,0.0,21.1,22.0
+760460,2026-06-23,Group Stage,Pierre Atcho,Panama,Croatia,1,19.0,1.0,0.0,42.0,10.0
+760460,2026-06-23,Group Stage,Pierre Atcho,Croatia,Panama,0,12.0,1.0,0.0,58.0,19.0
+760461,2026-06-23,Group Stage,Jalal Jayed,Portugal,Uzbekistan,1,14.0,1.0,0.0,65.9,14.0
+760461,2026-06-23,Group Stage,Jalal Jayed,Uzbekistan,Portugal,0,15.0,1.0,0.0,34.1,18.0
+760459,2026-06-24,Group Stage,Maurizio Mariani,Colombia,Congo DR,1,12.0,2.0,0.0,63.5,10.0
+760459,2026-06-24,Group Stage,Maurizio Mariani,Congo DR,Colombia,0,16.0,1.0,0.0,36.5,15.0
+760462,2026-06-24,Group Stage,Jesús Valenzuela,Bosnia-Herzegovina,Qatar,1,9.0,1.0,0.0,54.4,10.0
+760462,2026-06-24,Group Stage,Jesús Valenzuela,Qatar,Bosnia-Herzegovina,0,14.0,1.0,0.0,45.6,13.0
+760463,2026-06-24,Group Stage,Ramon Abatti Abel,Switzerland,Canada,1,19.0,1.0,0.0,55.3,16.0
+760463,2026-06-24,Group Stage,Ramon Abatti Abel,Canada,Switzerland,0,13.0,2.0,0.0,44.7,9.0
+760464,2026-06-24,Group Stage,Danny Makkelie,Morocco,Haiti,1,10.0,0.0,0.0,69.1,20.0
+760464,2026-06-24,Group Stage,Danny Makkelie,Haiti,Morocco,0,18.0,3.0,0.0,30.9,25.0
+760465,2026-06-24,Group Stage,César Arturo Ramos Palazuelos,Scotland,Brazil,1,10.0,1.0,0.0,46.0,12.0
+760465,2026-06-24,Group Stage,César Arturo Ramos Palazuelos,Brazil,Scotland,0,11.0,2.0,0.0,54.0,14.0
+760466,2026-06-25,Group Stage,Facundo Tello,South Africa,South Korea,1,7.0,1.0,0.0,31.6,11.0
+760466,2026-06-25,Group Stage,Facundo Tello,South Korea,South Africa,0,9.0,1.0,0.0,68.4,12.0
+760467,2026-06-25,Group Stage,Yael Falcón Pérez,Czechia,Mexico,1,9.0,0.0,0.0,51.9,12.0
+760467,2026-06-25,Group Stage,Yael Falcón Pérez,Mexico,Czechia,0,13.0,1.0,0.0,48.1,12.0
+760468,2026-06-25,Group Stage,Tori Penso,Ecuador,Germany,1,15.0,3.0,0.0,38.9,26.0
+760468,2026-06-25,Group Stage,Tori Penso,Germany,Ecuador,0,10.0,1.0,0.0,61.1,20.0
+760471,2026-06-25,Group Stage,Iván Arcides Barton Cisneros,Japan,Sweden,1,20.0,1.0,0.0,52.3,13.0
+760471,2026-06-25,Group Stage,Iván Arcides Barton Cisneros,Sweden,Japan,0,11.0,2.0,0.0,47.7,7.0
+760472,2026-06-25,Group Stage,Katia Itzel García,Tunisia,Netherlands,1,11.0,0.0,0.0,28.6,17.0
+760472,2026-06-25,Group Stage,Katia Itzel García,Netherlands,Tunisia,0,10.0,0.0,0.0,71.4,8.0
+760473,2026-06-25,Group Stage,Glenn Nyberg,Curaçao,Ivory Coast,1,11.0,2.0,0.0,36.7,17.0
+760473,2026-06-25,Group Stage,Glenn Nyberg,Ivory Coast,Curaçao,0,6.0,1.0,0.0,63.3,16.0
+760469,2026-06-26,Group Stage,Clément Turpin,Paraguay,Australia,1,9.0,1.0,0.0,44.0,24.0
+760469,2026-06-26,Group Stage,Clément Turpin,Australia,Paraguay,0,6.0,1.0,0.0,56.0,20.0
+760470,2026-06-26,Group Stage,Mustapha Ghorbal,Türkiye,United States,1,13.0,0.0,0.0,47.4,32.0
+760470,2026-06-26,Group Stage,Mustapha Ghorbal,United States,Türkiye,0,13.0,1.0,0.0,52.6,14.0
+760474,2026-06-26,Group Stage,Anthony Taylor,Senegal,Iraq,1,10.0,2.0,0.0,69.2,12.0
+760474,2026-06-26,Group Stage,Anthony Taylor,Iraq,Senegal,0,11.0,2.0,1.0,30.8,20.0
+760475,2026-06-26,Group Stage,Michael Oliver,Norway,France,1,9.0,1.0,0.0,43.3,17.0
+760475,2026-06-26,Group Stage,Michael Oliver,France,Norway,0,11.0,1.0,0.0,56.7,17.0
+760476,2026-06-27,Group Stage,Szymon Marciniak,Egypt,Iran,1,11.0,3.0,0.0,61.4,17.0
+760476,2026-06-27,Group Stage,Szymon Marciniak,Iran,Egypt,0,16.0,4.0,0.0,38.6,22.0
+760477,2026-06-27,Group Stage,Adham Mohammad,New Zealand,Belgium,1,10.0,2.0,0.0,45.5,10.0
+760477,2026-06-27,Group Stage,Adham Mohammad,Belgium,New Zealand,0,7.0,0.0,0.0,54.5,13.0
+760478,2026-06-27,Group Stage,Francois Letexier,Cape Verde,Saudi Arabia,1,10.0,1.0,0.0,51.0,15.0
+760478,2026-06-27,Group Stage,Francois Letexier,Saudi Arabia,Cape Verde,0,16.0,3.0,0.0,49.0,29.0
+760479,2026-06-27,Group Stage,Ismail Elfath,Uruguay,Spain,1,14.0,3.0,1.0,33.1,25.0
+760479,2026-06-27,Group Stage,Ismail Elfath,Spain,Uruguay,0,14.0,1.0,0.0,66.9,17.0
+760480,2026-06-27,Group Stage,Drew Fischer,Croatia,Ghana,1,9.0,1.0,0.0,53.3,14.0
+760480,2026-06-27,Group Stage,Drew Fischer,Ghana,Croatia,0,13.0,1.0,0.0,46.7,13.0
+760481,2026-06-27,Group Stage,Alireza Faghani,Colombia,Portugal,1,12.0,1.0,0.0,54.6,15.0
+760481,2026-06-27,Group Stage,Alireza Faghani,Portugal,Colombia,0,6.0,0.0,0.0,45.4,9.0
+760482,2026-06-27,Group Stage,Felix Zwayer,Congo DR,Uzbekistan,1,6.0,3.0,0.0,57.6,20.0
+760482,2026-06-27,Group Stage,Felix Zwayer,Uzbekistan,Congo DR,0,16.0,2.0,0.0,42.4,29.0
+760485,2026-06-27,Group Stage,Abdulrahman Al-Jassim,Panama,England,1,16.0,2.0,0.0,32.9,16.0
+760485,2026-06-27,Group Stage,Abdulrahman Al-Jassim,England,Panama,0,13.0,1.0,0.0,67.1,18.0
+760483,2026-06-28,Group Stage,Istvan Kovacs,Jordan,Argentina,1,13.0,3.0,0.0,26.7,16.0
+760483,2026-06-28,Group Stage,Istvan Kovacs,Argentina,Jordan,0,7.0,0.0,0.0,73.3,14.0
+760484,2026-06-28,Group Stage,Ilgiz Tantashev,Algeria,Austria,1,3.0,0.0,0.0,65.0,11.0
+760484,2026-06-28,Group Stage,Ilgiz Tantashev,Austria,Algeria,0,7.0,1.0,0.0,35.0,11.0
+760486,2026-06-28,Round of 32,João Pinheiro,South Africa,Canada,1,10.0,0.0,0.0,58.4,22.0
+760486,2026-06-28,Round of 32,João Pinheiro,Canada,South Africa,0,16.0,2.0,0.0,41.6,20.0
+760487,2026-06-29,Round of 32,Maurizio Mariani,Brazil,Japan,1,4.0,2.0,0.0,68.6,12.0
+760487,2026-06-29,Round of 32,Maurizio Mariani,Japan,Brazil,0,13.0,3.0,0.0,31.4,10.0
+760489,2026-06-29,Round of 32,Jalal Jayed,Germany,Paraguay,1,18.0,2.0,0.0,75.6,13.0
+760489,2026-06-29,Round of 32,Jalal Jayed,Paraguay,Germany,0,12.0,2.0,0.0,24.4,33.0
+760488,2026-06-30,Round of 32,Wilton Pereira Sampaio,Netherlands,Morocco,1,18.0,0.0,0.0,29.9,19.0
+760488,2026-06-30,Round of 32,Wilton Pereira Sampaio,Morocco,Netherlands,0,15.0,1.0,0.0,70.1,19.0
+760490,2026-06-30,Round of 32,Jesús Valenzuela,Ivory Coast,Norway,1,6.0,0.0,0.0,47.0,24.0
+760490,2026-06-30,Round of 32,Jesús Valenzuela,Norway,Ivory Coast,0,7.0,1.0,0.0,53.0,19.0
+760492,2026-06-30,Round of 32,Danny Makkelie,France,Sweden,1,14.0,0.0,0.0,61.0,13.0
+760492,2026-06-30,Round of 32,Danny Makkelie,Sweden,France,0,10.0,0.0,0.0,39.0,13.0
+760491,2026-07-01,Round of 32,Slavko Vincici,Mexico,Ecuador,1,10.0,0.0,0.0,42.8,10.0
+760491,2026-07-01,Round of 32,Slavko Vincici,Ecuador,Mexico,0,14.0,3.0,1.0,57.2,11.0
+760493,2026-07-01,Round of 32,"Martínez, Héctor",Belgium,Senegal,1,22.0,1.0,0.0,52.3,12.0
+760493,2026-07-01,Round of 32,"Martínez, Héctor",Senegal,Belgium,0,12.0,1.0,0.0,47.7,12.0
+760495,2026-07-01,Round of 32,Adham Mohammad,England,Congo DR,1,10.0,1.0,0.0,59.7,11.0
+760495,2026-07-01,Round of 32,Adham Mohammad,Congo DR,England,0,12.0,1.0,0.0,40.3,20.0
+760494,2026-07-02,Round of 32,Raphael Claus,United States,Bosnia-Herzegovina,1,7.0,0.0,1.0,48.4,12.0
+760494,2026-07-02,Round of 32,Raphael Claus,Bosnia-Herzegovina,United States,0,13.0,1.0,0.0,51.6,15.0
+760496,2026-07-02,Round of 32,Espen Eskas,Portugal,Croatia,1,6.0,1.0,0.0,60.4,19.0
+760496,2026-07-02,Round of 32,Espen Eskas,Croatia,Portugal,0,12.0,2.0,0.0,39.6,22.0
+760497,2026-07-02,Round of 32,Glenn Nyberg,Spain,Austria,1,8.0,0.0,0.0,64.4,19.0
+760497,2026-07-02,Round of 32,Glenn Nyberg,Austria,Spain,0,15.0,1.0,0.0,35.6,16.0
+760498,2026-07-03,Round of 32,Yael Falcón Pérez,Switzerland,Algeria,1,10.0,0.0,0.0,44.5,20.0
+760498,2026-07-03,Round of 32,Yael Falcón Pérez,Algeria,Switzerland,0,12.0,2.0,0.0,55.5,21.0
+760499,2026-07-03,Round of 32,Gustavo Tejera,Australia,Egypt,1,12.0,0.0,0.0,41.7,10.0
+760499,2026-07-03,Round of 32,Gustavo Tejera,Egypt,Australia,0,14.0,2.0,0.0,58.3,15.0
+760500,2026-07-03,Round of 32,Drew Fischer,Argentina,Cape Verde,1,13.0,1.0,0.0,63.6,22.0
+760500,2026-07-03,Round of 32,Drew Fischer,Cape Verde,Argentina,0,12.0,1.0,0.0,36.4,19.0
+760501,2026-07-04,Round of 32,Clément Turpin,Colombia,Ghana,1,14.0,2.0,0.0,60.7,12.0
+760501,2026-07-04,Round of 32,Clément Turpin,Ghana,Colombia,0,10.0,3.0,0.0,39.3,13.0
+760502,2026-07-04,Round of 16,Michael Oliver,Canada,Morocco,1,24.0,4.0,0.0,44.7,18.0
+760502,2026-07-04,Round of 16,Michael Oliver,Morocco,Canada,0,14.0,4.0,0.0,55.3,13.0
+760503,2026-07-04,Round of 16,Ilgiz Tantashev,Paraguay,France,1,13.0,0.0,0.0,24.1,29.0
+760503,2026-07-04,Round of 16,Ilgiz Tantashev,France,Paraguay,0,11.0,3.0,0.0,75.9,13.0
+760504,2026-07-05,Round of 16,Ismail Elfath,Brazil,Norway,1,7.0,1.0,0.0,33.6,23.0
+760504,2026-07-05,Round of 16,Ismail Elfath,Norway,Brazil,0,6.0,0.0,0.0,66.4,14.0
+760505,2026-07-06,Round of 16,Alireza Faghani,Mexico,England,1,14.0,2.0,0.0,66.9,16.0
+760505,2026-07-06,Round of 16,Alireza Faghani,England,Mexico,0,7.0,4.0,1.0,33.1,18.0
+760506,2026-07-06,Round of 16,Anthony Taylor,Portugal,Spain,1,9.0,2.0,0.0,44.6,14.0
+760506,2026-07-06,Round of 16,Anthony Taylor,Spain,Portugal,0,13.0,1.0,0.0,55.4,18.0
+760507,2026-07-07,Round of 16,Adham Mohammad,United States,Belgium,1,11.0,2.0,0.0,55.9,20.0
+760507,2026-07-07,Round of 16,Adham Mohammad,Belgium,United States,0,9.0,0.0,0.0,44.1,22.0
+760508,2026-07-07,Round of 16,Iván Arcides Barton Cisneros,Switzerland,Colombia,1,22.0,3.0,0.0,53.4,12.0
+760508,2026-07-07,Round of 16,Iván Arcides Barton Cisneros,Colombia,Switzerland,0,21.0,2.0,0.0,46.6,17.0
+760509,2026-07-07,Round of 16,Francois Letexier,Argentina,Egypt,1,13.0,0.0,0.0,63.6,20.0
+760509,2026-07-07,Round of 16,Francois Letexier,Egypt,Argentina,0,11.0,4.0,0.0,36.4,16.0
+760510,2026-07-09,Quarterfinals,Facundo Tello,France,Morocco,1,10.0,0.0,0.0,48.0,11.0
+760510,2026-07-09,Quarterfinals,Facundo Tello,Morocco,France,0,13.0,1.0,0.0,52.0,16.0
+760511,2026-07-10,Quarterfinals,Michael Oliver,Spain,Belgium,1,13.0,2.0,0.0,67.9,11.0
+760511,2026-07-10,Quarterfinals,Michael Oliver,Belgium,Spain,0,18.0,2.0,0.0,32.1,10.0
+760512,2026-07-11,Quarterfinals,Clément Turpin,Norway,England,1,10.0,1.0,0.0,47.6,24.0
+760512,2026-07-11,Quarterfinals,Clément Turpin,England,Norway,0,8.0,0.0,0.0,52.4,15.0
+760513,2026-07-12,Quarterfinals,João Pinheiro,Argentina,Switzerland,1,14.0,3.0,0.0,59.0,17.0
+760513,2026-07-12,Quarterfinals,João Pinheiro,Switzerland,Argentina,0,18.0,1.0,1.0,41.0,11.0
+760514,2026-07-14,Semifinals,Iván Arcides Barton Cisneros,France,Spain,1,11.0,2.0,0.0,49.1,13.0
+760514,2026-07-14,Semifinals,Iván Arcides Barton Cisneros,Spain,France,0,12.0,1.0,0.0,50.9,22.0
+760515,2026-07-15,Semifinals,Ismail Elfath,England,Argentina,1,11.0,1.0,0.0,35.8,15.0
+760515,2026-07-15,Semifinals,Ismail Elfath,Argentina,England,0,15.0,3.0,0.0,64.2,20.0
+760516,2026-07-18,3rd-Place Match,Jesús Valenzuela,France,England,1,14.0,0.0,0.0,45.9,16.0
+760516,2026-07-18,3rd-Place Match,Jesús Valenzuela,England,France,0,8.0,0.0,0.0,54.1,27.0
+760517,2026-07-19,Final,Slavko Vincici,Spain,Argentina,1,21.0,0.0,0.0,65.1,17.0
+760517,2026-07-19,Final,Slavko Vincici,Argentina,Spain,0,25.0,4.0,1.0,34.9,18.0
