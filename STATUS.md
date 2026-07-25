@@ -6,7 +6,7 @@ Last updated: 2026-07-25
 
 - Local: `~/repos/other/cancherism`
 - Remote: https://github.com/r-uben/cancherism
-- Branch: `feat/full-tournament-panel` @ `358eda9` (unpushed; `main` @ `f2510e8`)
+- Branch: `feat/full-tournament-panel` @ `134c1c4` (unpushed; `main` @ `f2510e8`)
 - Public note: https://rubenfernandezfuertes.com/posts/2026/july/cancherism-fouls-cards-and-the-wrong-p-value.html
   — **published version is now superseded by the local write-up; site needs redeploy**
 
@@ -67,17 +67,22 @@ uv run cancherism 10     # full tournament panel (104 matches + referees)
 uv run cancherism 11     # referee-adjusted discipline
 ```
 
-## Headline scorecard (revised 2026-07-25, referee-adjusted)
+## Headline scorecard (2026-07-25, context-adjusted)
 
-| Exhibit | Status after §3 | Note |
-|---------|-----------------|------|
-| **E01** Egypt R16 (Letexier) | **survives** | ARG 0% vs ref's own 16.3%; EGY 36.4% |
-| **Jordan GS** (Kovacs) | partial | ARG 0 / JOR 3 cards, but ref lenient generally |
-| **F01** Mac Allister ~14′ | media consensus only | sits in match where ARG carded 8–0 |
+Superseded twice today. These are the numbers after correction 4; the raw
+cards-per-foul figures previously here were biased (see the log).
+
+| Exhibit | Status | Note |
+|---------|--------|------|
+| **F01** Mac Allister 14′ | media consensus, contemporaneous | Sky live: "very fortunate not to get a card"; but ARG carded 6–0 in that match |
 | **F02** Tagliafico–Yamal 1H | media consensus only | ARG took the only 1H card (41′) |
-| Spain, full tournament | **new finding** | 5.9% cards/foul, 2/16 deep-run — softest finalist |
-| Argentina, full tournament | **median** | 12.4%, 26/48 overall, 10/16 deep-run |
+| **E01** Egypt R16 (Letexier) | **does not survive** | ARG 0 cards vs 1.2 expected, z −1.14; Egypt's own cards exactly as predicted |
+| Argentina, tournament | **within normal bounds** | O/E 0.93, mean z −0.24, 46th pct of 195 team-matches |
+| Spain, tournament | more leniently treated, n.s. | O/E 0.55, z −1.62 |
+| Any under-carded outlier | **none exists** | 0 of 195 team-matches below z −1.96, vs ~5 expected by chance |
+| Media singling-out ARG | **not found** | within-match MH odds ratio 0.93 |
 | Collina | FIFA institutional | defends VAR/integrity; not independent |
+
 
 ## Recent decisions
 
@@ -88,10 +93,18 @@ uv run cancherism 11     # referee-adjusted discipline
 - **Referee identity is now a covariate** — leave-one-out baselines per official
   (`output/referee_effects.md`). Argentina-specific leniency must clear the
   referee's own norm, not just the opponent's rate.
-- **Lead exhibit moved F01 → E01.** Egypt survives referee adjustment; the final
-  runs against the thesis (ARG carded above Vinčić's baseline, Spain zero).
-- **Spain's tournament notebook (5.9%) reported as a finding**, descriptive only —
-  6 cards over 8 matches is not a test.
+- **Cards per foul is a biased estimator** and is retired. Fouls are not equally
+  cardable; the quantity is P(card | the foul warranted one). Use context-adjusted
+  O/E (`output/cardability.md`, `output/match_cardability.md`).
+- **Each card links to exactly one foul** (`card.foul_id`). The loose ±3′ rule
+  flagged 418 fouls for 283 cards and inflated every expectation ~1.5×.
+- **Comparisons are within-match** where possible: both sides share referee,
+  writer, stakes and opponent quality.
+- **Multiple comparisons are reported**, not just extremes. 195 team-matches
+  produce ~5 rows past z −1.96 by chance; picking the most extreme and quoting
+  its z is the error to avoid.
+- **E01 demoted.** Egypt's cards were exactly as context predicted; the earlier
+  "Letexier was harsh on Egypt" reading was a raw-rate artefact.
 - Scripts now run via `uv run cancherism NN` (pyproject + `cancherism.cli`).
 - **Publish path:** personal site post + news blurb + RSS (not a journal submission).
 
