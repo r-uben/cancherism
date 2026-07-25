@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import csv
 import importlib.util
+from collections import defaultdict
 import sqlite3
 from pathlib import Path
 
@@ -81,7 +82,11 @@ CREATE TABLE card (
   card_type   TEXT,
   player      TEXT,
   team        TEXT,
-  text        TEXT
+  text        TEXT,
+  -- Exactly one foul per card (nearest same-team foul within +/-3', same player
+  -- preferred). A many-to-many link makes "expected cards" count fouls-near-a-card
+  -- instead of cards: 283 cards flag 418 fouls under the loose rule.
+  foul_id     TEXT REFERENCES foul(foul_id)
 );
 CREATE INDEX ix_card_event ON card(event_id, minute_num);
 
@@ -272,6 +277,33 @@ def main() -> None:
             if r["event_id"] in known
         ],
     )
+
+    # --- one-to-one card -> foul assignment -----------------------------
+    # Greedy nearest match, same player preferred, then same team within +/-3'.
+    fouls_by = defaultdict(list)
+    for fid, eid, tm, pl, mn in con.execute(
+        "SELECT foul_id,event_id,foul_team,foul_player,minute_num FROM foul"
+        " WHERE minute_num IS NOT NULL"
+    ):
+        fouls_by[(eid, tm)].append((mn, fid, (pl or "").strip()))
+    taken: set[str] = set()
+    links: list[tuple] = []
+    for cid, eid, tm, pl, mn in con.execute(
+        "SELECT card_id,event_id,team,player,minute_num FROM card"
+        " WHERE minute_num IS NOT NULL ORDER BY event_id, minute_num"
+    ):
+        cands = [
+            (abs(fm - mn), 0 if (pl or "").strip() == fpl else 1, fid)
+            for fm, fid, fpl in fouls_by.get((eid, (tm or "").strip()), ())
+            if abs(fm - mn) <= 3.0 and fid not in taken
+        ]
+        if not cands:
+            continue
+        # same player first, then closest in time
+        cands.sort(key=lambda c: (c[1], c[0]))
+        taken.add(cands[0][2])
+        links.append((cands[0][2], cid))
+    con.executemany("UPDATE card SET foul_id=? WHERE card_id=?", links)
 
     con.executemany("INSERT INTO outlet VALUES (?,?,?,?,?)", OUTLETS)
     valid_outlets = {o[0] for o in OUTLETS}

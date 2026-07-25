@@ -43,10 +43,7 @@ LR = 0.25
 QUERY = """
 SELECT f.foul_id, f.event_id, f.foul_team, f.foul_player,
        f.minute_num, f.period, f.x, f.y,
-       (SELECT COUNT(*) FROM card c
-         WHERE c.event_id = f.event_id AND c.team = f.foul_team
-           AND c.minute_num IS NOT NULL
-           AND ABS(c.minute_num - f.minute_num) <= 3) AS carded
+       (SELECT COUNT(*) FROM card c WHERE c.foul_id = f.foul_id) AS carded
 FROM foul f
 WHERE f.minute_num IS NOT NULL AND f.foul_team IS NOT NULL
 ORDER BY f.event_id, f.minute_num
@@ -58,7 +55,8 @@ def features(r: dict) -> list[float]:
     x, y = r["x"], r["y"]
     return [
         1.0,
-        r["minute_num"] / 90.0,
+        min(r["minute_num"], 90.0) / 90.0,
+        1.0 if r["minute_num"] > 90.0 else 0.0,   # extra time: own level, no extrapolation
         1.0 if r["period"] and r["period"] > 1 else 0.0,
         min(r["nth_player"], 5) / 5.0,
         min(r["nth_team"], 20) / 20.0,
