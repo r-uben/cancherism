@@ -182,6 +182,19 @@ def _load(stem: str):
 N = _load("08_path_minute_narration.py")
 
 
+# Foul rows carry ESPN's team field; card rows are parsed out of commentary
+# text, which uses FIFA's names. Six teams differ, and every card-to-foul join
+# is on team name, so they silently scored zero cards until this map existed.
+CARD_TEAM_ALIAS = {
+    "Bosnia and Herzegovina": "Bosnia-Herzegovina",
+    "Cabo Verde": "Cape Verde",
+    "IR Iran": "Iran",
+    "Korea Republic": "South Korea",
+    "Côte d'Ivoire": "Ivory Coast",
+    "USA": "United States",
+}
+
+
 def read(path: Path) -> list[dict]:
     if not path.exists():
         return []
@@ -251,7 +264,9 @@ def main() -> None:
             (
                 r["event_id"], r["minute_raw"],
                 N.parse_minute(r.get("minute_raw") or ""),
-                r["card_type"], r.get("player"), r.get("team"), r.get("text"),
+                r["card_type"], r.get("player"),
+                CARD_TEAM_ALIAS.get((r.get("team") or "").strip(), (r.get("team") or "").strip()),
+                r.get("text"),
             )
             for r in read(PROC / "tournament_cards.csv")
             if r["event_id"] in known
