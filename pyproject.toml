@@ -3,7 +3,9 @@ name = "cancherism"
 version = "0.1.0"
 description = "Multi-source study of tactical fouling, under-carding, and dirty-play claims, WC2026"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "playwright>=1.61.0",
+]
 
 [project.scripts]
 cancherism = "cancherism.cli:main"
