@@ -6,14 +6,24 @@ Last updated: 2026-07-25
 
 - Local: `~/repos/other/cancherism`
 - Remote: https://github.com/r-uben/cancherism
-- Branch: `main` @ `0590ee0` (+ local STATUS/writeup publish pointer pending commit)
+- Branch: `feat/full-tournament-panel` @ `358eda9` (unpushed; `main` @ `f2510e8`)
 - Public note: https://rubenfernandezfuertes.com/posts/2026/july/cancherism-fouls-cards-and-the-wrong-p-value.html
+  — **published version is now superseded by the local write-up; site needs redeploy**
 
 ## Stage
 
-**Write-up + 3 figures ready; site post updated (pending deploy).**  
-HF data + multi-country panels + path-wide minute narration live. Figures:
-path card rates, final minute strip, coverage matrix. L3 video still empty.
+**Thesis unsupported after four measurement corrections.** See
+`docs/log/2026-07-25_measurement-corrections.md` for the full sequence.
+
+Full tournament in a relational store (104 matches, 2,376 fouls, 283 cards,
+referee per match). Sky live transcripts for 90 matches — the only outlet that
+retains them; BBC's are gone from the web. Context-adjusted cards say Argentina
+were officiated within normal bounds (O/E 0.93, 46th percentile of 195
+team-matches) and no team-match anywhere is an under-carding outlier once
+multiple comparisons are accounted for.
+
+**The published site post contradicts every measurement in this repo.**
+
 
 ## Live drafts / artefacts
 
@@ -51,36 +61,54 @@ path card rates, final minute strip, coverage matrix. L3 video still empty.
 Rebuild:
 
 ```bash
-python3 scripts/07_prepare_hf_data.py
-python3 scripts/08_path_minute_narration.py
+uv run cancherism 07     # HF pack
+uv run cancherism 08     # path minute narration
+uv run cancherism 10     # full tournament panel (104 matches + referees)
+uv run cancherism 11     # referee-adjusted discipline
 ```
 
-## Headline scorecard
+## Headline scorecard (revised 2026-07-25, referee-adjusted)
 
-| Incident | Level | Families under_carded | AR |
-|----------|-------|----------------------:|----|
-| **F01** Mac Allister ~14′ | foul | UK ES FR DE IN IT (6) | oppose/silent |
-| **F02** Tagliafico–Yamal 1H | foul pattern | UK ES FR IN IT (5) | silent |
-| **E01** Egypt R16 | match aggregate | EN + MENA_AR + DE + EG_FA | n/a |
-| Collina | FIFA institutional | defends VAR/integrity | not independent |
+| Exhibit | Status after §3 | Note |
+|---------|-----------------|------|
+| **E01** Egypt R16 (Letexier) | **survives** | ARG 0% vs ref's own 16.3%; EGY 36.4% |
+| **Jordan GS** (Kovacs) | partial | ARG 0 / JOR 3 cards, but ref lenient generally |
+| **F01** Mac Allister ~14′ | media consensus only | sits in match where ARG carded 8–0 |
+| **F02** Tagliafico–Yamal 1H | media consensus only | ARG took the only 1H card (41′) |
+| Spain, full tournament | **new finding** | 5.9% cards/foul, 2/16 deep-run — softest finalist |
+| Argentina, full tournament | **median** | 12.4%, 26/48 overall, 10/16 deep-run |
+| Collina | FIFA institutional | defends VAR/integrity; not independent |
 
 ## Recent decisions
 
 - Unit of analysis = **foul** (`foul_id`), not match fouls/90.
 - Multi-country scored by **country family**, not UK clone count; AR oppose counts as oppose.
 - Collina coded as **FIFA defence**, not neutral audit.
-- Minute narration: Opta dense path-wide; BBC all 8 matches; ES/AR live for **final only**.
 - E01 stays **aggregate** (not 13 foul-level multi-source events).
-- Repo lives under `~/repos/other/`, not `research/`.
+- **Referee identity is now a covariate** — leave-one-out baselines per official
+  (`output/referee_effects.md`). Argentina-specific leniency must clear the
+  referee's own norm, not just the opponent's rate.
+- **Lead exhibit moved F01 → E01.** Egypt survives referee adjustment; the final
+  runs against the thesis (ARG carded above Vinčić's baseline, Spain zero).
+- **Spain's tournament notebook (5.9%) reported as a finding**, descriptive only —
+  6 cards over 8 matches is not a test.
+- Scripts now run via `uv run cancherism NN` (pyproject + `cancherism.cli`).
 - **Publish path:** personal site post + news blurb + RSS (not a journal submission).
 
 ## Outstanding TODOs
 
-1. Deploy website post + figures (push `website` main when approved)
-2. Push cancherism (figures + script + write-up) when approved
-3. Human L3 video codes for F01 / F02 29′ (`l3_video_codes.csv`) — needs tape
-4. Optional Spain full-path L1 control
+1. **Redeploy site post** — live version carries superseded conclusions
+2. Push `feat/full-tournament-panel`; merge to `main` when approved
+3. L3 video on **E01** (Egypt), matched ARG/EGY fouls, rubric-blind — `l3_video_codes.csv`
+4. Media baseline beyond ARG's path, so F01/F02 have a denominator
+5. Referee effects with shrinkage / multi-tournament panel (≈2.5 matches per official is thin)
+6. Archive the primary Werning post — §1 still attributes a conclusion from recollection only
 
 ## Next action
 
-**Push website `main` to deploy post + figures** (after user confirm).
+**Rewrite `output/writeup_cancherism.md` against
+`docs/log/2026-07-25_measurement-corrections.md`.** The uncommitted revision in
+the working tree is itself stale — it asserts the salience finding that
+correction 2 overturned. Do not commit it as-is.
+
+Then decide on the live site post, which still carries the original claims.
